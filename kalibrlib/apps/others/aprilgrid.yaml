@@ -1,0 +1,7 @@
+%YAML:1.0
+
+target_type: aprilgrid
+tagCols: 6
+tagRows: 6
+tagSize: 0.0275
+tagSpacing: 0.3
