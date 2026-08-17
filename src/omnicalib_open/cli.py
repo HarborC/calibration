@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .cache import normalize_detector_name
 from .nn_detector import normalize_device
-from .orchestrator import DEFAULT_KALIBR_IMAGE, run_full_pipeline
+from .orchestrator import run_full_pipeline
 
 
 def _add_run_arguments(parser: argparse.ArgumentParser) -> None:
@@ -34,7 +34,11 @@ def _add_run_arguments(parser: argparse.ArgumentParser) -> None:
         help="NN-Detector device; GPU failure automatically falls back to CPU (default: auto)",
     )
     parser.add_argument("--nn-model", type=Path, help=argparse.SUPPRESS)
-    parser.add_argument("--kalibr-image", default=DEFAULT_KALIBR_IMAGE, help=argparse.SUPPRESS)
+    parser.add_argument(
+        "--kalibr-root",
+        type=Path,
+        help="local kalibrlib directory; defaults to <project>/kalibrlib",
+    )
     parser.add_argument("--kalibr-detector-processes", type=int, default=0, help=argparse.SUPPRESS)
     parser.add_argument("--overwrite", action="store_true")
 
@@ -48,7 +52,7 @@ def _run_from_args(args: argparse.Namespace) -> int:
         output_dir=args.output,
         detector=args.detector,
         nn_model=args.nn_model,
-        kalibr_image=args.kalibr_image,
+        kalibr_root=args.kalibr_root,
         kalibr_detector_processes=args.kalibr_detector_processes,
         device=args.device,
         overwrite=args.overwrite,
@@ -82,3 +86,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "run":
         return _run_from_args(args)
     raise RuntimeError(f"Unsupported command: {args.command}")
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

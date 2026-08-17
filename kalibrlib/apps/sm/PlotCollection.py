@@ -1,12 +1,16 @@
 # import wxversion
 # wxversion.ensureMinimal('2.8')
 
-import wx
-import wx.aui
 import matplotlib as mpl
-from matplotlib.backends.backend_wxagg import FigureCanvasWxAgg as Canvas
-from matplotlib.backends.backend_wx import NavigationToolbar2Wx as Toolbar
 import collections
+
+try:
+    import wx
+except ModuleNotFoundError:
+    class _WxUnavailable:
+        Panel = object
+
+    wx = _WxUnavailable()
 
 class PlotCollection:
     def __init__(self, window_name="", window_size=(800,600)):
@@ -54,21 +58,27 @@ class PlotCollection:
         """
         if len(list(self.figureList.keys())) == 0:
             return
+        global wx
+        import wx
+        import wx.aui
+        from matplotlib.backends.backend_wxagg import FigureCanvasWxAgg as Canvas
+        from matplotlib.backends.backend_wx import NavigationToolbar2Wx as Toolbar
+
         app = wx.App()
         frame = wx.Frame(None,-1,self.frame_name, size=self.window_size)
-        plotter = self.PlotNotebook(frame)
+        plotter = self.PlotNotebook(frame, Canvas, Toolbar)
         for name in list(self.figureList.keys()):
             plotter.add(name, self.figureList[name])
         frame.Show()
         app.MainLoop()
         
     class Plot(wx.Panel):
-        def __init__(self, parent, fig, id = -1, dpi = None, **kwargs):
+        def __init__(self, parent, fig, canvas_class, toolbar_class, id = -1, dpi = None, **kwargs):
             wx.Panel.__init__(self, parent, id=id, **kwargs)
             fig.set_figheight(2)
             fig.set_figwidth(2)
-            self.canvas = Canvas(self, -1, fig)
-            self.toolbar = Toolbar(self.canvas)
+            self.canvas = canvas_class(self, -1, fig)
+            self.toolbar = toolbar_class(self.canvas)
             self.toolbar.Realize()
     
             sizer = wx.BoxSizer(wx.VERTICAL)
@@ -77,13 +87,15 @@ class PlotCollection:
             self.SetSizer(sizer)
     
     class PlotNotebook(wx.Panel):
-        def __init__(self, parent, id = -1):
+        def __init__(self, parent, canvas_class, toolbar_class, id = -1):
             wx.Panel.__init__(self, parent, id=id)
             self.nb = wx.aui.AuiNotebook(self)
+            self.canvas_class = canvas_class
+            self.toolbar_class = toolbar_class
             sizer = wx.BoxSizer()
             sizer.Add(self.nb, 1, wx.EXPAND)
             self.SetSizer(sizer)
     
         def add(self,name, fig):
-           page = PlotCollection.Plot(self.nb, fig)
+           page = PlotCollection.Plot(self.nb, fig, self.canvas_class, self.toolbar_class)
            self.nb.AddPage(page,name)

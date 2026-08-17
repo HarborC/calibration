@@ -33,22 +33,25 @@ Users only need to provide:
 
 ## 1. Installation
 
-Requirements: Linux, Conda, and Docker. NN-Detector GPU inference also requires a working NVIDIA driver.
+Requirements: Linux, Conda or Micromamba, and a local build of the bundled `kalibrlib`. NN-Detector GPU inference also requires a working NVIDIA driver.
 
 ```bash
 cd Opensource
-conda env create -f environment.yml
-conda activate omnicalib-open
+micromamba create -n droid -f environment.yml
+micromamba activate droid
 ```
 
-Pull the published Kalibr image and assign the default image name used by OmniCalib:
+`conda env create -f environment.yml` is equivalent if you use Conda. Activate the same environment when building and running so Kalibr links against that Python installation.
+
+Build the bundled ROS-free Kalibr library once:
 
 ```bash
-docker pull hkustswarm/co-calib:v1.0
-docker tag hkustswarm/co-calib:v1.0 omnicalib-kalibr:latest
+./kalibrlib/build.sh
 ```
 
-Regular users do not need to compile Kalibr.
+The build selects generic system BLAS/LAPACK rather than MKL, avoiding incompatible MKL installations on newer Ubuntu releases. PDF report generation is disabled by default for headless use; set `KALIBR_NO_REPORT=0` to enable it.
+
+The default command automatically uses `kalibrlib/`. Use `--kalibr-root /path/to/kalibrlib` to select another local build. The NN detections used by Datawash are passed unchanged to local Kalibr for final optimization.
 
 ## 2. One-command Calibration
 
@@ -94,7 +97,7 @@ omnicalib run \
   --device cpu
 ```
 
-The selected detector is used consistently by both Datawash and final calibration. ACV-Detector runs on CPU inside the Kalibr container.
+The selected detector is used consistently by both Datawash and final calibration. ACV-Detector runs on the local CPU through `kalibrlib`.
 
 By default, results are written beside the input as `<input-name>_omnicalib/`. Use `--output /path/to/output` to select another directory. Add `--overwrite` to replace an existing result directory.
 
@@ -228,9 +231,10 @@ Editable example configurations are provided in:
 ├── kalibr/
 │   ├── calibration-camchain.yaml
 │   ├── calibration-results-cam.txt
-│   └── calibration-report-cam.pdf
 └── summary.json
 ```
+
+Set `KALIBR_NO_REPORT=0` before running if a PDF report is required.
 
 `selected_roles.csv` records anchor, covisible, and mono-fill selections. Its `active_cameras` field lists the cameras actually used at each timestamp.
 

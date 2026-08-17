@@ -16,22 +16,23 @@ OmniCalib Open 面向任意数量相机，自动完成输入识别、标定板�
 
 ## 1. 安装
 
-要求：Linux、Conda、Docker。使用 NN-Detector GPU 推理时还需要可用的 NVIDIA 驱动。
+要求：Linux、Conda 或 Micromamba，以及已编译的本地无 ROS `kalibrlib`。使用 NN-Detector GPU 推理时还需要可用的 NVIDIA 驱动。
 
 ```bash
 cd Opensource
-conda env create -f environment.yml
-conda activate omnicalib-open
+micromamba create -n droid -f environment.yml
+micromamba activate droid
 ```
 
-拉取项目发布的 Kalibr 镜像，并设置为工具使用的默认名称：
+使用 Conda 时可等价执行 `conda env create -f environment.yml`。编译和运行时请激活同一个环境，保证 Kalibr 链接到该环境中的 Python。
 
 ```bash
-docker pull hkustswarm/co-calib:v1.0
-docker tag hkustswarm/co-calib:v1.0 omnicalib-kalibr:latest
+./kalibrlib/build.sh
 ```
 
-普通用户不需要编译 Kalibr。
+构建会使用通用系统 BLAS/LAPACK 而非 MKL，避免新版 Ubuntu 上的 MKL 运行库冲突。无桌面环境下默认不生成 PDF 报告；需要时在运行前设置 `KALIBR_NO_REPORT=0`。
+
+默认会使用仓库中的 `kalibrlib/`；也可通过 `--kalibr-root /path/to/kalibrlib` 指定其他本地构建。Datawash 使用的 NN 检测角点会原样传给本地 Kalibr 做最终优化。
 
 ## 2. 一键标定
 
@@ -77,7 +78,7 @@ omnicalib run \
   --device cpu
 ```
 
-选择的 Detector 会同时用于 Datawash 和最终标定。ACV-Detector 在 Kalibr 容器中使用 CPU 运行。
+选择的 Detector 会同时用于 Datawash 和最终标定。ACV-Detector 通过本地 `kalibrlib` 在 CPU 上运行。
 
 默认结果写入输入数据旁的 `<input-name>_omnicalib/`。可使用 `--output /path/to/output` 指定目录；目标目录已经存在时，使用 `--overwrite` 重新生成。
 
@@ -211,9 +212,10 @@ tagSpacing: 0.3
 ├── kalibr/
 │   ├── calibration-camchain.yaml
 │   ├── calibration-results-cam.txt
-│   └── calibration-report-cam.pdf
 └── summary.json
 ```
+
+如需生成 PDF 报告，请在运行前设置 `KALIBR_NO_REPORT=0`。
 
 `selected_roles.csv` 记录 anchor、covisible 和 mono fill 的选择结果。`active_cameras` 表示该时刻实际参与标定的相机。
 

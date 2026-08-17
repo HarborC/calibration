@@ -4,9 +4,10 @@ channels:
 dependencies:
   - python=3.10
   - pip
+  - python-igraph
   - pip:
-      - numpy>=2,<3
-      - opencv-python>=4.12
+      - numpy>=1.25,<2
+      - opencv-python>=4.8,<4.12
       - onnxruntime-gpu; platform_system == "Linux" and platform_machine == "x86_64"
       - onnxruntime; platform_system != "Linux" or platform_machine != "x86_64"
       - PyYAML

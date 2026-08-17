@@ -2,6 +2,17 @@ function(add_python_export_library TARGET_NAME)
   # 查找 Python 和 Boost
   find_package(PythonLibs REQUIRED)
   include_directories(${PYTHON_INCLUDE_DIRS})
+  execute_process(
+    COMMAND ${PYTHON_EXECUTABLE} -c "import numpy; print(numpy.get_include())"
+    RESULT_VARIABLE NUMPY_INCLUDE_RESULT
+    OUTPUT_VARIABLE NUMPY_INCLUDE_DIR
+    OUTPUT_STRIP_TRAILING_WHITESPACE
+  )
+  if(NUMPY_INCLUDE_RESULT EQUAL 0)
+    include_directories(${NUMPY_INCLUDE_DIR})
+  else()
+    message(FATAL_ERROR "NumPy headers are required to build Python extensions")
+  endif()
 
   if(APPLE)
     set(BOOST_COMPONENTS system)

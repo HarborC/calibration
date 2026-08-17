@@ -1,8 +1,6 @@
 from __future__ import annotations
 
 import json
-import os
-import subprocess
 from pathlib import Path
 from typing import Sequence
 
@@ -11,13 +9,9 @@ import numpy as np
 from .bag_writer import write_full_ros1_bag
 from .cache import write_cache
 from .models import DetectionRecord, FrameGroup, RigSpec
+from .native_kalibr import run_native_acv_extractor
 from .rig import require_kalibr_models
 from .sources import all_records, decode_frame
-
-
-def _docker_mount(source: Path, target: str, *, read_only: bool = False) -> str:
-    suffix = ":ro" if read_only else ""
-    return f"{source.resolve()}:{target}{suffix}"
 
 
 def extract_acv_detection_cache(
@@ -28,7 +22,7 @@ def extract_acv_detection_cache(
     target_path: str | Path,
     output_dir: str | Path,
     confidence_threshold: float,
-    docker_image: str,
+    kalibr_root: str | Path | None,
     num_processes: int = 0,
     overwrite: bool = False,
 ) -> Path:
@@ -43,42 +37,15 @@ def extract_acv_detection_cache(
         raise FileExistsError(f"cache exists: {cache_path}")
     write_full_ros1_bag(bag_path, groups=groups, rig=rig, overwrite=overwrite)
 
-    command = [
-        "docker",
-        "run",
-        "--rm",
-        "--user",
-        f"{os.getuid()}:{os.getgid()}",
-        "-e",
-        "HOME=/tmp",
-        "-e",
-        "ROS_HOME=/tmp/.ros",
-        "-e",
-        "MPLCONFIGDIR=/tmp/matplotlib",
-        "-v",
-        _docker_mount(bag_path, "/input/images.bag", read_only=True),
-        "-v",
-        _docker_mount(Path(rig_path), "/input/rig.yaml", read_only=True),
-        "-v",
-        _docker_mount(Path(target_path), "/input/target.yaml", read_only=True),
-        "-v",
-        _docker_mount(output, "/output"),
-        str(docker_image),
-        "omnicalib-acv-extract",
-        "--bag",
-        "/input/images.bag",
-        "--rig",
-        "/input/rig.yaml",
-        "--target",
-        "/input/target.yaml",
-        "--output",
-        "/output/kalibr_raw_detections.npz",
-        "--report",
-        "/output/kalibr_raw_detections.json",
-        "--num-processes",
-        str(max(0, int(num_processes))),
-    ]
-    subprocess.run(command, check=True)
+    run_native_acv_extractor(
+        bag_path=bag_path,
+        rig_path=rig_path,
+        target_path=target_path,
+        output_path=raw_path,
+        report_path=report_path,
+        kalibr_root=kalibr_root,
+        num_processes=num_processes,
+    )
 
     with np.load(raw_path, allow_pickle=False) as arrays:
         raw_rows = {

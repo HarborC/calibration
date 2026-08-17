@@ -83,6 +83,10 @@ def parseArgs():
     groupSource.add_argument('--topics', nargs='+', dest='topics', help='The list of image topics', required=True)
     groupSource.add_argument('--bag-from-to', metavar='bag_from_to', type=float, nargs=2, help='Use the bag data starting from up to this time [s]')
     groupSource.add_argument('--bag-freq', metavar='bag_freq', type=float, help='Frequency to extract features at [hz]')
+    groupSource.add_argument('--precomputed-detections', type=str, help='OmniCalib NN detection-cache directory')
+    groupSource.add_argument('--camera-ids', nargs='+', help='Camera ids corresponding to --topics when using precomputed detections')
+    groupSource.add_argument('--nn-conf-thr', type=float, default=0.0, help='Minimum NN corner confidence (default: %(default)s)')
+    groupSource.add_argument('--nn-min-corners', type=int, default=4, help='Minimum NN corners per image (default: %(default)s)')
 
     groupTarget = parser.add_argument_group('Calibration target configuration')
     groupTarget.add_argument('--target', dest='targetYaml', help='Calibration target configuration as yaml file', required=True)
@@ -124,6 +128,9 @@ def parseArgs():
     #some checks
     if len(parsed.topics) != len(parsed.models):
         sm.logError("Please specify exactly one camera model (--models) for each topic (--topics).")
+        sys.exit(2)
+    if parsed.precomputed_detections and (not parsed.camera_ids or len(parsed.camera_ids) != len(parsed.topics)):
+        sm.logError("--precomputed-detections requires one --camera-ids entry for every topic.")
         sys.exit(2)
         
     if parsed.minViewOutlier<1:
@@ -175,9 +182,18 @@ def main():
                 
             #extract the targets
             multithreading = not (parsed.verbose or parsed.showextraction)
-            observations = kc.extractCornersFromDataset(cam.dataset, cam.ctarget.detector, 
-                                                        multithreading=multithreading, clearImages=False,
-                                                        noTransformation=True)
+            if parsed.precomputed_detections:
+                observations = kc.load_aprilgrid_observations(
+                    parsed.precomputed_detections,
+                    camera_id=parsed.camera_ids[cam_id],
+                    target=cam.ctarget.detector.target(),
+                    confidence_threshold=parsed.nn_conf_thr,
+                    minimum_corners=parsed.nn_min_corners,
+                )
+            else:
+                observations = kc.extractCornersFromDataset(cam.dataset, cam.ctarget.detector,
+                                                            multithreading=multithreading, clearImages=False,
+                                                            noTransformation=True)
             
             #populate the database
             for obs in observations:

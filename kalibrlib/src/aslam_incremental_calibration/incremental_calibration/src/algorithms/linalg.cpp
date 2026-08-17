@@ -26,7 +26,6 @@
 
 #include <cholmod.h>
 #include <SuiteSparseQR.hpp>
-#include <spqr.hpp>
 
 #include "aslam/calibration/exceptions/OutOfBoundException.h"
 #include "aslam/calibration/exceptions/InvalidOperationException.h"
@@ -268,8 +267,19 @@ namespace aslam {
       if (cholmod == NULL)
         throw NullPointerException("cholmod", __FILE__, __LINE__,
           __PRETTY_FUNCTION__);
-      return 20.0 * static_cast<double>(A->nrow + A->ncol) * eps *
-        spqr_maxcolnorm<double>(A, cholmod);
+      const SuiteSparse_long* column_offsets =
+        reinterpret_cast<const SuiteSparse_long*>(A->p);
+      const double* values = reinterpret_cast<const double*>(A->x);
+      double maximum_column_norm = 0.0;
+      for (size_t column = 0; column < A->ncol; ++column) {
+        double squared_norm = 0.0;
+        for (SuiteSparse_long index = column_offsets[column];
+             index < column_offsets[column + 1]; ++index) {
+          squared_norm += values[index] * values[index];
+        }
+        maximum_column_norm = std::max(maximum_column_norm, std::sqrt(squared_norm));
+      }
+      return 20.0 * static_cast<double>(A->nrow + A->ncol) * eps * maximum_column_norm;
     }
 
     double svGap(const Eigen::VectorXd& sv, std::ptrdiff_t rank) {

@@ -1,23 +1,19 @@
-#!/usr/bin/env python3
 from __future__ import annotations
 
 import argparse
 import json
 import os
-import sys
 from pathlib import Path
 
-import numpy as np
 import cv2
-
-sys.path.insert(0, "/opt/omnicalib/src")
+import numpy as np
 
 import aslam_cv_backend as acvb
 import kalibr_camera_calibration as kcc
 import kalibr_common as kc
 
-from omnicalib_open.corner_order import kalibr_target_to_canonical
-from omnicalib_open.rig import load_rig, require_kalibr_models
+from .corner_order import kalibr_target_to_canonical
+from .rig import load_rig, require_kalibr_models
 
 
 CAMERA_MODELS = {
@@ -63,7 +59,7 @@ def _timestamp_to_ns(stamp: object) -> int:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Extract ACV-Detector AprilGrid detections")
+    parser = argparse.ArgumentParser(description="Extract native Kalibr AprilGrid detections")
     parser.add_argument("--bag", required=True, type=Path)
     parser.add_argument("--rig", required=True, type=Path)
     parser.add_argument("--target", required=True, type=Path)
@@ -110,10 +106,7 @@ def main() -> int:
             timestamps.append(_timestamp_to_ns(observation.time()))
             all_points.append(points)
             all_confidence.append(confidence)
-        per_camera[camera.camera_id] = {
-            "images": int(dataset.numImages()),
-            "observations": int(len(observations)),
-        }
+        per_camera[camera.camera_id] = {"images": int(dataset.numImages()), "observations": int(len(observations))}
 
     output = args.output.resolve()
     output.parent.mkdir(parents=True, exist_ok=True)
