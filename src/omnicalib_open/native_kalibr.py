@@ -42,7 +42,10 @@ def kalibrlib_environment(root: str | Path | None = None) -> tuple[Path, dict[st
         str(resolved_root / "apps"),
         _prepend_path(str(runtime), _prepend_path(str(source_root), environment.get("PYTHONPATH"))),
     )
-    environment["LD_LIBRARY_PATH"] = str(runtime)
+    environment["LD_LIBRARY_PATH"] = _prepend_path(
+        str(runtime),
+        _prepend_path(str(Path(sys.prefix) / "lib"), environment.get("LD_LIBRARY_PATH")),
+    )
     environment.setdefault("MPLBACKEND", "Agg")
     environment.setdefault("KALIBR_NO_REPORT", "1")
     return resolved_root, environment

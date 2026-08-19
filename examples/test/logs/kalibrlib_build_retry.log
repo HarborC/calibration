@@ -1,0 +1,535 @@
+-- Found AMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found AMD library: /data/cjg/micromamba/envs/worldwarp/lib/libamd.so
+-- Found CAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libcamd.so
+-- Found COLAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found COLAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libcolamd.so
+-- Found CCOLAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CCOLAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libccolamd.so
+-- Found CHOLMOD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CHOLMOD library: /data/cjg/micromamba/envs/worldwarp/lib/libcholmod.so
+-- Found SUITESPARSEQR headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found SUITESPARSEQR library: /data/cjg/micromamba/envs/worldwarp/lib/libspqr.so
+-- Did not find Intel TBB library, assuming SuiteSparseQR was not compiled with TBB.
+-- Found SUITESPARSE_CONFIG headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found SUITESPARSE_CONFIG library: /data/cjg/micromamba/envs/worldwarp/lib/libsuitesparseconfig.so
+-- Found LIBRT library: /usr/lib/x86_64-linux-gnu/librt.a
+-- Adding librt: /usr/lib/x86_64-linux-gnu/librt.a to SuiteSparse_config libraries (required on Linux & Unix [not OSX] if SuiteSparse is compiled with timing).
+-- Found METIS library: /data/cjg/micromamba/envs/worldwarp/lib/libmetis.so
+CMake Warning (policy) at src/Schweizer-Messer/sm_common/CMakeLists.txt:12 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at src/Schweizer-Messer/sm_boost/CMakeLists.txt:12 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system serialization thread
+CMake Warning (policy) at src/Schweizer-Messer/sm_logging/CMakeLists.txt:9 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system thread regex
+CMake Warning (policy) at src/Schweizer-Messer/sm_property_tree/CMakeLists.txt:10 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system filesystem
+CMake Warning (policy) at src/Schweizer-Messer/sm_timing/CMakeLists.txt:7 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system
+CMake Warning (policy) at src/Schweizer-Messer/sm_matrix_archive/CMakeLists.txt:9 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system filesystem
+CMake Warning (policy) at src/Schweizer-Messer/sm_opencv/CMakeLists.txt:12 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system
+CMake Warning (policy) at src/Schweizer-Messer/sm_eigen/CMakeLists.txt:9 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system serialization
+CMake Warning (policy) at src/Schweizer-Messer/sm_kinematics/CMakeLists.txt:9 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system serialization filesystem
+-- Found AMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found AMD library: /data/cjg/micromamba/envs/worldwarp/lib/libamd.so
+-- Found CAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libcamd.so
+-- Found COLAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found COLAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libcolamd.so
+-- Found CCOLAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CCOLAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libccolamd.so
+-- Found CHOLMOD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CHOLMOD library: /data/cjg/micromamba/envs/worldwarp/lib/libcholmod.so
+-- Found SUITESPARSEQR headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found SUITESPARSEQR library: /data/cjg/micromamba/envs/worldwarp/lib/libspqr.so
+-- Did not find Intel TBB library, assuming SuiteSparseQR was not compiled with TBB.
+-- Found SUITESPARSE_CONFIG headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found SUITESPARSE_CONFIG library: /data/cjg/micromamba/envs/worldwarp/lib/libsuitesparseconfig.so;/usr/lib/x86_64-linux-gnu/librt.a
+-- Found LIBRT library: /usr/lib/x86_64-linux-gnu/librt.a
+-- Adding librt: /usr/lib/x86_64-linux-gnu/librt.a to SuiteSparse_config libraries (required on Linux & Unix [not OSX] if SuiteSparse is compiled with timing).
+-- Found METIS library: /data/cjg/micromamba/envs/worldwarp/lib/libmetis.so
+CMake Warning (policy) at src/aslam_optimizer/aslam_backend/CMakeLists.txt:13 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system thread
+-- Found AMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found AMD library: /data/cjg/micromamba/envs/worldwarp/lib/libamd.so
+-- Found CAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libcamd.so
+-- Found COLAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found COLAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libcolamd.so
+-- Found CCOLAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CCOLAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libccolamd.so
+-- Found CHOLMOD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CHOLMOD library: /data/cjg/micromamba/envs/worldwarp/lib/libcholmod.so
+-- Found SUITESPARSEQR headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found SUITESPARSEQR library: /data/cjg/micromamba/envs/worldwarp/lib/libspqr.so
+-- Did not find Intel TBB library, assuming SuiteSparseQR was not compiled with TBB.
+-- Found SUITESPARSE_CONFIG headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found SUITESPARSE_CONFIG library: /data/cjg/micromamba/envs/worldwarp/lib/libsuitesparseconfig.so;/usr/lib/x86_64-linux-gnu/librt.a
+-- Found LIBRT library: /usr/lib/x86_64-linux-gnu/librt.a
+-- Adding librt: /usr/lib/x86_64-linux-gnu/librt.a to SuiteSparse_config libraries (required on Linux & Unix [not OSX] if SuiteSparse is compiled with timing).
+-- Found METIS library: /data/cjg/micromamba/envs/worldwarp/lib/libmetis.so
+CMake Warning (policy) at src/aslam_optimizer/aslam_backend_expressions/CMakeLists.txt:14 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system
+-- Found AMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found AMD library: /data/cjg/micromamba/envs/worldwarp/lib/libamd.so
+-- Found CAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libcamd.so
+-- Found COLAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found COLAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libcolamd.so
+-- Found CCOLAMD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CCOLAMD library: /data/cjg/micromamba/envs/worldwarp/lib/libccolamd.so
+-- Found CHOLMOD headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found CHOLMOD library: /data/cjg/micromamba/envs/worldwarp/lib/libcholmod.so
+-- Found SUITESPARSEQR headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found SUITESPARSEQR library: /data/cjg/micromamba/envs/worldwarp/lib/libspqr.so
+-- Did not find Intel TBB library, assuming SuiteSparseQR was not compiled with TBB.
+-- Found SUITESPARSE_CONFIG headers in: /data/cjg/micromamba/envs/worldwarp/include/suitesparse
+-- Found SUITESPARSE_CONFIG library: /data/cjg/micromamba/envs/worldwarp/lib/libsuitesparseconfig.so;/usr/lib/x86_64-linux-gnu/librt.a
+-- Found LIBRT library: /usr/lib/x86_64-linux-gnu/librt.a
+-- Adding librt: /usr/lib/x86_64-linux-gnu/librt.a to SuiteSparse_config libraries (required on Linux & Unix [not OSX] if SuiteSparse is compiled with timing).
+-- Found METIS library: /data/cjg/micromamba/envs/worldwarp/lib/libmetis.so
+CMake Warning (policy) at src/aslam_nonparametric_estimation/aslam_splines/CMakeLists.txt:9 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at src/aslam_incremental_calibration/incremental_calibration/CMakeLists.txt:9 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system thread
+CMake Warning (policy) at src/aslam_cv/aslam_time/CMakeLists.txt:10 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system
+CMake Warning (policy) at src/aslam_cv/aslam_imgproc/CMakeLists.txt:10 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at src/aslam_cv/aslam_cameras/CMakeLists.txt:10 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system serialization filesystem
+CMake Warning (policy) at src/aslam_cv/aslam_cv_backend/CMakeLists.txt:10 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system
+CMake Warning (policy) at src/aslam_cv/aslam_cv_error_terms/CMakeLists.txt:10 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at src/aslam_cv/aslam_cv_serialization/CMakeLists.txt:10 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system serialization
+CMake Warning (policy) at src/aslam_offline_calibration/kalibr_errorterms/CMakeLists.txt:9 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system
+CMake Warning (policy) at src/python/numpy_eigen/CMakeLists.txt:10 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:3 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/numpy_eigen/CMakeLists.txt:31 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:37 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/numpy_eigen/CMakeLists.txt:31 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: python312
+CMake Warning (policy) at src/python/aslam_backend_python/CMakeLists.txt:8 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: thread
+CMake Warning (policy) at cmake/add_python_export_library.cmake:3 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/aslam_backend_python/CMakeLists.txt:13 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:37 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/aslam_backend_python/CMakeLists.txt:13 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: python312
+CMake Warning (policy) at src/python/sm_python/CMakeLists.txt:14 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: system serialization
+CMake Warning (policy) at cmake/add_python_export_library.cmake:3 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/sm_python/CMakeLists.txt:19 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:37 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/sm_python/CMakeLists.txt:19 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: python312
+CMake Warning (policy) at cmake/add_python_export_library.cmake:3 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/incremental_calibration_python/CMakeLists.txt:9 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:37 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/incremental_calibration_python/CMakeLists.txt:9 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:3 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/bsplines_python/CMakeLists.txt:6 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:37 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/bsplines_python/CMakeLists.txt:6 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:3 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/aslam_splines_python/CMakeLists.txt:6 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:37 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/aslam_splines_python/CMakeLists.txt:6 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at src/python/aslam_cv_python/CMakeLists.txt:7 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: serialization
+CMake Warning (policy) at cmake/add_python_export_library.cmake:3 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/aslam_cv_python/CMakeLists.txt:17 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:37 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/aslam_cv_python/CMakeLists.txt:17 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found Boost: /data/cjg/micromamba/envs/worldwarp/lib/cmake/Boost-1.85.0/BoostConfig.cmake (found version "1.85.0") found components: python312
+CMake Warning (policy) at cmake/add_python_export_library.cmake:3 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/aslam_cv_backend_python/CMakeLists.txt:11 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:37 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/aslam_cv_backend_python/CMakeLists.txt:11 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:3 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/kalibr_errorterms_python/CMakeLists.txt:11 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at cmake/add_python_export_library.cmake:37 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/python/kalibr_errorterms_python/CMakeLists.txt:11 (add_python_export_library)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Configuring done (2.0s)
+-- Generating done (0.2s)
+-- Build files have been written to: /data/cjg/projects/SLAM/calibration/kalibrlib/build
+ninja: Entering directory `/data/cjg/projects/SLAM/calibration/kalibrlib/build'
+[1/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/BlockCholeskyLinearSolverOptions.cpp.o
+[2/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/SparseCholeskyLinearSolverOptions.cpp.o
+[3/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/DenseQRLinearSolverOptions.cpp.o
+[4/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/NoMask.cpp.o
+[5/534] Building CXX object src/Schweizer-Messer/sm_random/CMakeFiles/sm_random.dir/src/random.cpp.o
+FAILED: [code=1] src/Schweizer-Messer/sm_random/CMakeFiles/sm_random.dir/src/random.cpp.o 
+/usr/bin/c++  -I/data/cjg/micromamba/envs/worldwarp/include/opencv4 -I/data/cjg/micromamba/envs/worldwarp/include/eigen3 -I/data/cjg/micromamba/envs/worldwarp/include/suitesparse -I/data/cjg/projects/SLAM/calibration/kalibrlib/src/Schweizer-Messer/sm_random/include -O3 -DNDEBUG -std=gnu++14   -fPIC -MD -MT src/Schweizer-Messer/sm_random/CMakeFiles/sm_random.dir/src/random.cpp.o -MF src/Schweizer-Messer/sm_random/CMakeFiles/sm_random.dir/src/random.cpp.o.d -o src/Schweizer-Messer/sm_random/CMakeFiles/sm_random.dir/src/random.cpp.o -c /data/cjg/projects/SLAM/calibration/kalibrlib/src/Schweizer-Messer/sm_random/src/random.cpp
+In file included from /data/cjg/projects/SLAM/calibration/kalibrlib/src/Schweizer-Messer/sm_random/src/random.cpp:1:
+/data/cjg/projects/SLAM/calibration/kalibrlib/src/Schweizer-Messer/sm_random/include/sm/random.hpp:4:10: fatal error: boost/cstdint.hpp: No such file or directory
+    4 | #include <boost/cstdint.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~
+compilation terminated.
+[6/534] Building CXX object src/Schweizer-Messer/sm_common/CMakeFiles/sm_common.dir/src/progress_info.cpp.o
+[7/534] Building CXX object src/Schweizer-Messer/sm_timing/CMakeFiles/sm_timing.dir/src/NsecTimeUtilities.cpp.o
+[8/534] Building CXX object src/Schweizer-Messer/sm_property_tree/CMakeFiles/sm_property_tree.dir/src/PropertyTreeImplementation.cpp.o
+[9/534] Building CXX object src/Schweizer-Messer/sm_logging/CMakeFiles/sm_logging.dir/src/LoggingEvent.cpp.o
+[10/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/Segment.cc.o
+[11/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/Edge.cc.o
+[12/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/MathUtil.cc.o
+[13/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/SparseQRLinearSolverOptions.cpp.o
+[14/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/UnionFindSimple.cc.o
+[15/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/GLine2D.cc.o
+[16/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/GLineSegment2D.cc.o
+[17/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/Gaussian.cc.o
+[18/534] Building CXX object src/Schweizer-Messer/sm_boost/CMakeFiles/sm_boost.dir/src/portable_binary_iarchive.cpp.o
+[19/534] Building CXX object src/aslam_optimizer/sparse_block_matrix/CMakeFiles/sparse_block_matrix.dir/src/sparse_helper.cpp.o
+[20/534] Building CXX object src/Schweizer-Messer/sm_property_tree/CMakeFiles/sm_property_tree.dir/src/BoostPropertyTreeSupport.cpp.o
+[21/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/FloatImage.cc.o
+[22/534] Building CXX object src/Schweizer-Messer/sm_eigen/CMakeFiles/sm_eigen.dir/src/random.cpp.o
+[23/534] Building CXX object src/Schweizer-Messer/sm_logging/CMakeFiles/sm_logging.dir/src/Logger.cpp.o
+[24/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/TrustRegionPolicy.cpp.o
+[25/534] Building CXX object src/aslam_optimizer/sparse_block_matrix/CMakeFiles/sparse_block_matrix.dir/src/matrix_structure.cpp.o
+[26/534] Building CXX object src/aslam_cv/aslam_time/CMakeFiles/aslam_time.dir/src/duration.cpp.o
+[27/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/Matrix.cpp.o
+[28/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/EulerAnglesZXY.cpp.o
+[29/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/GrayModel.cc.o
+[30/534] Building CXX object src/Schweizer-Messer/sm_boost/CMakeFiles/sm_boost.dir/src/portable_binary_oarchive.cpp.o
+[31/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/NoDistortion.cpp.o
+[32/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/DesignVariable.cpp.o
+[33/534] Building CXX object src/Schweizer-Messer/sm_property_tree/CMakeFiles/sm_property_tree.dir/src/PropertyTree.cpp.o
+[34/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/GaussNewtonTrustRegionPolicy.cpp.o
+[35/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/RollingShutter.cpp.o
+[36/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/RotationalKinematics.cpp.o
+[37/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/LevenbergMarquardtTrustRegionPolicy.cpp.o
+[38/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/DescriptorBase.cpp.o
+[39/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/EulerAnglesYawPitchRoll.cpp.o
+[40/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/EulerAnglesZYX.cpp.o
+[41/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/GlobalShutter.cpp.o
+[42/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/Quad.cc.o
+[43/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/KeypointBase.cpp.o
+[44/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/rotations.cpp.o
+[45/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/Triangulation.cpp.o
+[46/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/BackProjection.cpp.o
+[47/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/DogLegTrustRegionPolicy.cpp.o
+[48/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/DenseMatrix.cpp.o
+[49/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/Image.cpp.o
+[50/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/RotationVector.cpp.o
+[51/534] Building CXX object src/Schweizer-Messer/sm_property_tree/CMakeFiles/sm_property_tree.dir/src/BoostPropertyTree.cpp.o
+[52/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/transformations.cpp.o
+[53/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/EquidistantDistortion.cpp.o
+[54/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/EulerRodriguez.cpp.o
+[55/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/FovDistortion.cpp.o
+[56/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/ImageMask.cpp.o
+[57/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/homogeneous_coordinates.cpp.o
+[58/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/FrameBase.cpp.o
+[59/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/RadialTangentialDistortion.cpp.o
+[60/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/Landmark.cpp.o
+[61/534] Building CXX object src/aslam_optimizer/sparse_block_matrix/CMakeFiles/sparse_block_matrix.dir/src/marginal_covariance_cholesky.cpp.o
+[62/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/HomogeneousPoint.cpp.o
+[63/534] Building CXX object src/aslam_cv/aslam_time/CMakeFiles/aslam_time.dir/src/time.cpp.o
+[64/534] Building CXX object src/Schweizer-Messer/sm_logging/CMakeFiles/sm_logging.dir/src/StdOutLogger.cpp.o
+[65/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/MEstimatorPolicies.cpp.o
+[66/534] Building CXX object src/Schweizer-Messer/sm_logging/CMakeFiles/sm_logging.dir/src/Tokens.cpp.o
+[67/534] Building CXX object src/aslam_cv/aslam_cameras/CMakeFiles/aslam_cameras.dir/src/GridCalibrationTargetBase.cpp.o
+[68/534] Building CXX object src/aslam_optimizer/aslam_backend/CMakeFiles/aslam_backend.dir/src/SparseBlockMatrixWrapper.cpp.o
+[69/534] Building CXX object src/Schweizer-Messer/sm_logging/CMakeFiles/sm_logging.dir/src/LoggingGlobals.cpp.o
+[70/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/TagFamily.cc.o
+[71/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_1_float.cpp.o
+[72/534] Building CXX object src/Schweizer-Messer/sm_matrix_archive/CMakeFiles/sm_matrix_archive.dir/src/MatrixArchive.cpp.o
+[73/534] Building CXX object src/Schweizer-Messer/sm_boost/CMakeFiles/sm_boost.dir/src/JobQueue.cpp.o
+[74/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_3_uchar.cpp.o
+[75/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_2_uchar.cpp.o
+[76/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/numpy_eigen_export_module.cpp.o
+[77/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_3_double.cpp.o
+[78/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_4_long.cpp.o
+[79/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/UncertainHomogeneousPoint.cpp.o
+[80/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_3_int.cpp.o
+[81/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_6_int.cpp.o
+[82/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_5_float.cpp.o
+[83/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_1_int.cpp.o
+[84/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_4_int.cpp.o
+[85/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_1_double.cpp.o
+[86/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_1_long.cpp.o
+[87/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_4_double.cpp.o
+[88/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_5_int.cpp.o
+[89/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_6_float.cpp.o
+[90/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_1_uchar.cpp.o
+[91/534] Building CXX object src/Schweizer-Messer/sm_kinematics/CMakeFiles/sm_kinematics.dir/src/Transformation.cpp.o
+[92/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/Homography33.cc.o
+[93/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_3_float.cpp.o
+[94/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_2_float.cpp.o
+[95/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_5_double.cpp.o
+[96/534] Building CXX object src/aslam_offline_calibration/ethz_apriltag2/CMakeFiles/ethz_apriltag2.dir/src/TagDetection.cc.o
+[97/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_5_uchar.cpp.o
+[98/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_3_long.cpp.o
+[99/534] Building CXX object src/python/numpy_eigen/CMakeFiles/numpy_eigen.dir/src/autogen_module/import_1_4_uchar.cpp.o

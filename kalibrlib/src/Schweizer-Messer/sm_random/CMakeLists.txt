@@ -6,7 +6,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_definitions(-fPIC)
 
-include_directories(include)
+find_package(Boost REQUIRED)
+
+include_directories(include ${Boost_INCLUDE_DIRS})
 
 ##############
 ## Building ##

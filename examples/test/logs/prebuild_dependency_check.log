@@ -1,0 +1,326 @@
+=== dpkg dependencies ===
+=== pkg-config dependencies ===
+=== cmake locations ===
+/data/cjg/micromamba/envs/behavior/bin/cmake
+/data/cjg/micromamba/envs/cosmos-predict1/bin/cmake
+=== relevant source build definitions ===
+kalibrlib/CMakeLists.txt:4:find_package(Eigen3 REQUIRED)
+kalibrlib/CMakeLists.txt:6:# SuiteSparse (CHOLMOD 等)
+kalibrlib/CMakeLists.txt:11:find_package(SuiteSparse REQUIRED)
+kalibrlib/CMakeLists.txt:13:find_package(OpenCV REQUIRED)
+kalibrlib/CMakeLists.txt:14:include_directories(${OpenCV_INCLUDE_DIRS})
+kalibrlib/cmake/add_python_export_library.cmake:2:  # 查找 Python 和 Boost
+kalibrlib/cmake/add_python_export_library.cmake:4:  include_directories(${PYTHON_INCLUDE_DIRS})
+kalibrlib/cmake/add_python_export_library.cmake:6:    COMMAND ${PYTHON_EXECUTABLE} -c "import numpy; print(numpy.get_include())"
+kalibrlib/cmake/add_python_export_library.cmake:23:  string(REGEX MATCH "^[0-9]+\\.[0-9]+" PYTHON_VERSION_SHORT "${PYTHONLIBS_VERSION_STRING}")
+kalibrlib/cmake/add_python_export_library.cmake:24:  string(REPLACE "." "" PYTHON_VERSION_NUM ${PYTHON_VERSION_SHORT})
+kalibrlib/cmake/add_python_export_library.cmake:26:  if(PYTHONLIBS_VERSION_STRING VERSION_LESS 3)
+kalibrlib/cmake/add_python_export_library.cmake:27:    find_package(Boost QUIET)
+kalibrlib/cmake/add_python_export_library.cmake:28:    if(Boost_VERSION LESS 106700)
+kalibrlib/cmake/add_python_export_library.cmake:34:    list(APPEND BOOST_COMPONENTS python${PYTHON_VERSION_NUM})
+kalibrlib/cmake/add_python_export_library.cmake:37:  find_package(Boost REQUIRED COMPONENTS ${BOOST_COMPONENTS})
+kalibrlib/cmake/add_python_export_library.cmake:42:    ${PYTHON_LIBRARY}
+kalibrlib/cmake/add_python_export_library.cmake:43:    ${Boost_LIBRARIES}
+kalibrlib/cmake/add_python_export_library.cmake:53:  list(APPEND AMCF ${PYTHON_LIB_DIR}/${PYLIB_OUTPUT_NAME})
+kalibrlib/cmake/FindSuiteSparse.cmake:32:# FindSuiteSparse.cmake - Find SuiteSparse libraries & dependencies.
+kalibrlib/cmake/FindSuiteSparse.cmake:36:# SUITESPARSE_FOUND: TRUE iff SuiteSparse and all dependencies have been found.
+kalibrlib/cmake/FindSuiteSparse.cmake:37:# SUITESPARSE_INCLUDE_DIRS: Include directories for all SuiteSparse components.
+kalibrlib/cmake/FindSuiteSparse.cmake:38:# SUITESPARSE_LIBRARIES: Libraries for all SuiteSparse component libraries and
+kalibrlib/cmake/FindSuiteSparse.cmake:41:#                      SuiteSparse_config.h (>= v4).
+kalibrlib/cmake/FindSuiteSparse.cmake:47:#     on Ubuntu, SUITESPARSE_VERSION is 3.4.0 and found SuiteSparse is a system
+kalibrlib/cmake/FindSuiteSparse.cmake:48:#     install, in which case found version of SuiteSparse cannot be used to link
+kalibrlib/cmake/FindSuiteSparse.cmake:54:#                                search for SuiteSparse includes,
+kalibrlib/cmake/FindSuiteSparse.cmake:57:#                                search for SuiteSparse libraries,
+kalibrlib/cmake/FindSuiteSparse.cmake:61:# SuiteSparse components searched for, the SUITESPARSE_XX variables are the
+kalibrlib/cmake/FindSuiteSparse.cmake:89:# == Multifrontal Sparse QR (SuiteSparseQR)
+kalibrlib/cmake/FindSuiteSparse.cmake:94:# == Common configuration for all but CSparse (SuiteSparse version >= 4).
+kalibrlib/cmake/FindSuiteSparse.cmake:99:# == Common configuration for all but CSparse (SuiteSparse version < 4).
+kalibrlib/cmake/FindSuiteSparse.cmake:103:# Optional SuiteSparse Dependencies:
+kalibrlib/cmake/FindSuiteSparse.cmake:110:# FindSuiteSparse was invoked.
+kalibrlib/cmake/FindSuiteSparse.cmake:117:# Called if we failed to find SuiteSparse or any of it's required dependencies,
+kalibrlib/cmake/FindSuiteSparse.cmake:136:  if (SuiteSparse_FIND_QUIETLY)
+kalibrlib/cmake/FindSuiteSparse.cmake:137:    message(STATUS "Failed to find SuiteSparse - " ${REASON_MSG} ${ARGN})
+kalibrlib/cmake/FindSuiteSparse.cmake:138:  elseif (SuiteSparse_FIND_REQUIRED)
+kalibrlib/cmake/FindSuiteSparse.cmake:139:    message(FATAL_ERROR "Failed to find SuiteSparse - " ${REASON_MSG} ${ARGN})
+kalibrlib/cmake/FindSuiteSparse.cmake:143:    message("-- Failed to find SuiteSparse - " ${REASON_MSG} ${ARGN})
+kalibrlib/cmake/FindSuiteSparse.cmake:144:  endif (SuiteSparse_FIND_QUIETLY)
+kalibrlib/cmake/FindSuiteSparse.cmake:209:# Wrappers to find_path/library that pass the SuiteSparse search hints/paths.
+kalibrlib/cmake/FindSuiteSparse.cmake:241:          "Did not find ${COMPONENT} header (required SuiteSparse component).")
+kalibrlib/cmake/FindSuiteSparse.cmake:244:          "SuiteSparse component).")
+kalibrlib/cmake/FindSuiteSparse.cmake:265:          "Did not find ${COMPONENT} library (required SuiteSparse component).")
+kalibrlib/cmake/FindSuiteSparse.cmake:267:        message(STATUS "Did not find ${COMPONENT} library (optional SuiteSparse "
+kalibrlib/cmake/FindSuiteSparse.cmake:276:# Given the number of components of SuiteSparse, and to ensure that the
+kalibrlib/cmake/FindSuiteSparse.cmake:279:# of all variables that must be defined for SuiteSparse to be considered found.
+kalibrlib/cmake/FindSuiteSparse.cmake:286:    "Did not find BLAS library (required for SuiteSparse).")
+kalibrlib/cmake/FindSuiteSparse.cmake:294:    "Did not find LAPACK library (required for SuiteSparse).")
+kalibrlib/cmake/FindSuiteSparse.cmake:304:  SUITESPARSEQR REQUIRED FILES SuiteSparseQR.hpp LIBRARIES spqr)
+kalibrlib/cmake/FindSuiteSparse.cmake:306:  # SuiteSparseQR may be compiled with Intel Threading Building Blocks,
+kalibrlib/cmake/FindSuiteSparse.cmake:307:  # we assume that if TBB is installed, SuiteSparseQR was compiled with
+kalibrlib/cmake/FindSuiteSparse.cmake:313:      "include location: ${TBB_INCLUDE_DIRS}. Assuming SuiteSparseQR was "
+kalibrlib/cmake/FindSuiteSparse.cmake:315:    # Add the TBB libraries to the SuiteSparseQR libraries (the only
+kalibrlib/cmake/FindSuiteSparse.cmake:319:    message(STATUS "Did not find Intel TBB library, assuming SuiteSparseQR was "
+kalibrlib/cmake/FindSuiteSparse.cmake:324:# UFconfig / SuiteSparse_config.
+kalibrlib/cmake/FindSuiteSparse.cmake:326:# If SuiteSparse version is >= 4 then SuiteSparse_config is required.
+kalibrlib/cmake/FindSuiteSparse.cmake:327:# For SuiteSparse 3, UFconfig.h is required.
+kalibrlib/cmake/FindSuiteSparse.cmake:329:  SUITESPARSE_CONFIG FILES SuiteSparse_config.h LIBRARIES suitesparseconfig)
+kalibrlib/cmake/FindSuiteSparse.cmake:332:  # SuiteSparse_config (SuiteSparse version >= 4) requires librt library for
+kalibrlib/cmake/FindSuiteSparse.cmake:339:        "SuiteSparse_config libraries (required on Linux & Unix [not OSX] if "
+kalibrlib/cmake/FindSuiteSparse.cmake:340:        "SuiteSparse is compiled with timing).")
+kalibrlib/cmake/FindSuiteSparse.cmake:343:      message(STATUS "Could not find librt, but found SuiteSparse_config, "
+kalibrlib/cmake/FindSuiteSparse.cmake:344:        "assuming that SuiteSparse was compiled without timing.")
+kalibrlib/cmake/FindSuiteSparse.cmake:348:  # Failed to find SuiteSparse_config (>= v4 installs), instead look for
+kalibrlib/cmake/FindSuiteSparse.cmake:356:    "Failed to find either: SuiteSparse_config header & library (should be "
+kalibrlib/cmake/FindSuiteSparse.cmake:357:    "present in all SuiteSparse >= v4 installs), or UFconfig header (should "
+kalibrlib/cmake/FindSuiteSparse.cmake:358:    "be present in all SuiteSparse < v4 installs).")
+kalibrlib/cmake/FindSuiteSparse.cmake:361:# Extract the SuiteSparse version from the appropriate header (UFconfig.h for
+kalibrlib/cmake/FindSuiteSparse.cmake:362:# <= v3, SuiteSparse_config.h for >= v4).
+kalibrlib/cmake/FindSuiteSparse.cmake:366:  # SuiteSparse version <= 3.
+kalibrlib/cmake/FindSuiteSparse.cmake:371:      "information for <= v3 SuiteSparse installs, but UFconfig was found "
+kalibrlib/cmake/FindSuiteSparse.cmake:399:  # SuiteSparse version >= 4.
+kalibrlib/cmake/FindSuiteSparse.cmake:401:    ${SUITESPARSE_CONFIG_INCLUDE_DIR}/SuiteSparse_config.h)
+kalibrlib/cmake/FindSuiteSparse.cmake:405:      "information for >= v4 SuiteSparse installs, but SuiteSparse_config was "
+kalibrlib/cmake/FindSuiteSparse.cmake:435:# Only mark SuiteSparse as found if all required components and dependencies
+kalibrlib/cmake/FindSuiteSparse.cmake:462:  # As SuiteSparse includes are often all in the same directory, remove any
+kalibrlib/cmake/FindSuiteSparse.cmake:487:# Determine if we are running on Ubuntu with the package install of SuiteSparse
+kalibrlib/cmake/FindSuiteSparse.cmake:503:      # We are on Ubuntu, and the SuiteSparse version matches the broken
+kalibrlib/cmake/FindSuiteSparse.cmake:506:      message(STATUS "Found system install of SuiteSparse "
+kalibrlib/cmake/FindSuiteSparse.cmake:520:  find_package_handle_standard_args(SuiteSparse
+kalibrlib/cmake/FindSuiteSparse.cmake:523:    FAIL_MESSAGE "Failed to find some/all required components of SuiteSparse.")
+kalibrlib/cmake/FindSuiteSparse.cmake:526:  # find SuiteSparse to avoid a confusing autogenerated failure message
+kalibrlib/cmake/FindSuiteSparse.cmake:528:  find_package_handle_standard_args(SuiteSparse
+kalibrlib/cmake/FindSuiteSparse.cmake:530:    FAIL_MESSAGE "Failed to find some/all required components of SuiteSparse.")
+kalibrlib/src/aslam_offline_calibration/ethz_apriltag2/CMakeLists.txt:11:find_package(Eigen3 REQUIRED)
+kalibrlib/src/aslam_offline_calibration/ethz_apriltag2/CMakeLists.txt:12:find_package(OpenCV REQUIRED)
+kalibrlib/src/aslam_offline_calibration/ethz_apriltag2/CMakeLists.txt:17:  ${OpenCV_INCLUDE_DIRS}
+kalibrlib/src/aslam_offline_calibration/ethz_apriltag2/CMakeLists.txt:29:  ${OpenCV_LIBS}
+kalibrlib/src/aslam_offline_calibration/kalibr_errorterms/CMakeLists.txt:9:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/aslam_offline_calibration/kalibr_errorterms/CMakeLists.txt:14:  ${Boost_INCLUDE_DIRS}
+kalibrlib/src/aslam_offline_calibration/kalibr_errorterms/CMakeLists.txt:28:  ${Boost_LIBRARIES}
+kalibrlib/src/python/sm_python/CMakeLists.txt:7:find_package(Eigen3 REQUIRED)
+kalibrlib/src/python/sm_python/CMakeLists.txt:14:find_package(Boost REQUIRED COMPONENTS system serialization)
+kalibrlib/src/python/sm_python/CMakeLists.txt:41:  ${Boost_LIBRARIES} 
+kalibrlib/src/Schweizer-Messer/sm_eigen/CMakeLists.txt:9:find_package(Boost REQUIRED COMPONENTS system serialization)
+kalibrlib/src/Schweizer-Messer/sm_eigen/CMakeLists.txt:10:find_package(Eigen3 REQUIRED)
+kalibrlib/src/Schweizer-Messer/sm_eigen/CMakeLists.txt:12:include_directories(include ${EIGEN3_INCLUDE_DIRS} ${Boost_INCLUDE_DIRS})
+kalibrlib/src/Schweizer-Messer/sm_eigen/CMakeLists.txt:22:target_link_libraries(${PROJECT_NAME} ${Boost_LIBRARIES} sm_random)
+kalibrlib/src/aslam_cv/aslam_time/CMakeLists.txt:10:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/aslam_cv/aslam_time/CMakeLists.txt:12:include_directories(include ${Boost_INCLUDE_DIRS})
+kalibrlib/src/aslam_cv/aslam_time/CMakeLists.txt:29:  ${Boost_LIBRARIES}
+kalibrlib/src/Schweizer-Messer/sm_timing/CMakeLists.txt:7:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/Schweizer-Messer/sm_timing/CMakeLists.txt:12:include_directories(include ${Boost_INCLUDE_DIRS})
+kalibrlib/src/Schweizer-Messer/sm_timing/CMakeLists.txt:22:target_link_libraries(${PROJECT_NAME} ${Boost_LIBRARIES} sm_common)
+kalibrlib/src/aslam_nonparametric_estimation/bsplines/CMakeLists.txt:9:find_package(Eigen3 REQUIRED)
+kalibrlib/src/aslam_incremental_calibration/incremental_calibration/CMakeLists.txt:9:find_package(Boost REQUIRED COMPONENTS system thread)
+kalibrlib/src/aslam_incremental_calibration/incremental_calibration/CMakeLists.txt:10:find_package(Eigen3 REQUIRED)
+kalibrlib/src/aslam_incremental_calibration/incremental_calibration/CMakeLists.txt:12:include_directories(include ${Boost_INCLUDE_DIRS} ${EIGEN3_INCLUDE_DIR})
+kalibrlib/src/aslam_incremental_calibration/incremental_calibration/CMakeLists.txt:46:target_link_libraries(${PROJECT_NAME} ${Boost_LIBRARIES} ${TBB_LIBRARIES} sm_eigen aslam_backend)
+kalibrlib/src/aslam_cv/aslam_imgproc/CMakeLists.txt:10:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/aslam_cv/aslam_imgproc/CMakeLists.txt:12:include_directories(include ${Boost_INCLUDE_DIRS})
+kalibrlib/src/aslam_cv/aslam_imgproc/CMakeLists.txt:23:  ${Boost_LIBRARIES}
+kalibrlib/src/aslam_cv/aslam_cv_serialization/CMakeLists.txt:10:find_package(Boost REQUIRED COMPONENTS system serialization)
+kalibrlib/src/aslam_cv/aslam_cv_serialization/CMakeLists.txt:14:include_directories(include ${Boost_INCLUDE_DIRS})
+kalibrlib/src/aslam_cv/aslam_cv_serialization/CMakeLists.txt:27:  ${Boost_LIBRARIES}
+kalibrlib/src/python/aslam_backend_python/CMakeLists.txt:8:find_package(Boost REQUIRED COMPONENTS thread) 
+kalibrlib/src/python/aslam_backend_python/CMakeLists.txt:12:# This functions take TARGET_NAME PYTHON_MODULE_DIRECTORY sourceFile1 [sourceFile2 ...]
+kalibrlib/src/python/aslam_backend_python/CMakeLists.txt:32:  ${Boost_LIBRARIES}
+kalibrlib/src/Schweizer-Messer/sm_logging/CMakeLists.txt:9:find_package(Boost REQUIRED COMPONENTS system thread regex)
+kalibrlib/src/Schweizer-Messer/sm_logging/CMakeLists.txt:11:include_directories(include ${Boost_INCLUDE_DIRS})
+kalibrlib/src/Schweizer-Messer/sm_logging/CMakeLists.txt:26:target_link_libraries(${PROJECT_NAME} ${Boost_LIBRARIES})
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:32:# FindSuiteSparse.cmake - Find SuiteSparse libraries & dependencies.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:36:# SUITESPARSE_FOUND: TRUE iff SuiteSparse and all dependencies have been found.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:37:# SUITESPARSE_INCLUDE_DIRS: Include directories for all SuiteSparse components.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:38:# SUITESPARSE_LIBRARIES: Libraries for all SuiteSparse component libraries and
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:41:#                      SuiteSparse_config.h (>= v4).
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:47:#     on Ubuntu, SUITESPARSE_VERSION is 3.4.0 and found SuiteSparse is a system
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:48:#     install, in which case found version of SuiteSparse cannot be used to link
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:54:#                                search for SuiteSparse includes,
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:57:#                                search for SuiteSparse libraries,
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:61:# SuiteSparse components searched for, the SUITESPARSE_XX variables are the
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:89:# == Multifrontal Sparse QR (SuiteSparseQR)
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:94:# == Common configuration for all but CSparse (SuiteSparse version >= 4).
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:99:# == Common configuration for all but CSparse (SuiteSparse version < 4).
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:103:# Optional SuiteSparse Dependencies:
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:110:# FindSuiteSparse was invoked.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:117:# Called if we failed to find SuiteSparse or any of it's required dependencies,
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:136:  if (SuiteSparse_FIND_QUIETLY)
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:137:    message(STATUS "Failed to find SuiteSparse - " ${REASON_MSG} ${ARGN})
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:138:  elseif (SuiteSparse_FIND_REQUIRED)
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:139:    message(FATAL_ERROR "Failed to find SuiteSparse - " ${REASON_MSG} ${ARGN})
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:143:    message("-- Failed to find SuiteSparse - " ${REASON_MSG} ${ARGN})
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:144:  endif (SuiteSparse_FIND_QUIETLY)
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:209:# Wrappers to find_path/library that pass the SuiteSparse search hints/paths.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:241:          "Did not find ${COMPONENT} header (required SuiteSparse component).")
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:244:          "SuiteSparse component).")
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:265:          "Did not find ${COMPONENT} library (required SuiteSparse component).")
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:267:        message(STATUS "Did not find ${COMPONENT} library (optional SuiteSparse "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:276:# Given the number of components of SuiteSparse, and to ensure that the
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:279:# of all variables that must be defined for SuiteSparse to be considered found.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:286:    "Did not find BLAS library (required for SuiteSparse).")
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:294:    "Did not find LAPACK library (required for SuiteSparse).")
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:304:  SUITESPARSEQR REQUIRED FILES SuiteSparseQR.hpp LIBRARIES spqr)
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:306:  # SuiteSparseQR may be compiled with Intel Threading Building Blocks,
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:307:  # we assume that if TBB is installed, SuiteSparseQR was compiled with
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:313:      "include location: ${TBB_INCLUDE_DIRS}. Assuming SuiteSparseQR was "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:315:    # Add the TBB libraries to the SuiteSparseQR libraries (the only
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:319:    message(STATUS "Did not find Intel TBB library, assuming SuiteSparseQR was "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:324:# UFconfig / SuiteSparse_config.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:326:# If SuiteSparse version is >= 4 then SuiteSparse_config is required.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:327:# For SuiteSparse 3, UFconfig.h is required.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:329:  SUITESPARSE_CONFIG FILES SuiteSparse_config.h LIBRARIES suitesparseconfig)
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:332:  # SuiteSparse_config (SuiteSparse version >= 4) requires librt library for
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:339:        "SuiteSparse_config libraries (required on Linux & Unix [not OSX] if "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:340:        "SuiteSparse is compiled with timing).")
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:343:      message(STATUS "Could not find librt, but found SuiteSparse_config, "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:344:        "assuming that SuiteSparse was compiled without timing.")
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:348:  # Failed to find SuiteSparse_config (>= v4 installs), instead look for
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:356:    "Failed to find either: SuiteSparse_config header & library (should be "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:357:    "present in all SuiteSparse >= v4 installs), or UFconfig header (should "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:358:    "be present in all SuiteSparse < v4 installs).")
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:361:# Extract the SuiteSparse version from the appropriate header (UFconfig.h for
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:362:# <= v3, SuiteSparse_config.h for >= v4).
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:366:  # SuiteSparse version <= 3.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:371:      "information for <= v3 SuiteSparse installs, but UFconfig was found "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:399:  # SuiteSparse version >= 4.
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:401:    ${SUITESPARSE_CONFIG_INCLUDE_DIR}/SuiteSparse_config.h)
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:405:      "information for >= v4 SuiteSparse installs, but SuiteSparse_config was "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:435:# Only mark SuiteSparse as found if all required components and dependencies
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:462:  # As SuiteSparse includes are often all in the same directory, remove any
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:487:# Determine if we are running on Ubuntu with the package install of SuiteSparse
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:503:      # We are on Ubuntu, and the SuiteSparse version matches the broken
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:506:      message(STATUS "Found system install of SuiteSparse "
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:520:  find_package_handle_standard_args(SuiteSparse
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:523:    FAIL_MESSAGE "Failed to find some/all required components of SuiteSparse.")
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:526:  # find SuiteSparse to avoid a confusing autogenerated failure message
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:528:  find_package_handle_standard_args(SuiteSparse
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/cmake/FindSuiteSparse.cmake:530:    FAIL_MESSAGE "Failed to find some/all required components of SuiteSparse.")
+kalibrlib/src/Schweizer-Messer/sm_boost/CMakeLists.txt:12:find_package(Boost REQUIRED COMPONENTS system serialization thread)
+kalibrlib/src/Schweizer-Messer/sm_boost/CMakeLists.txt:14:include_directories(include ${Boost_INCLUDE_DIRS})
+kalibrlib/src/Schweizer-Messer/sm_boost/CMakeLists.txt:27:  ${Boost_LIBRARIES}
+kalibrlib/src/aslam_cv/aslam_cameras/CMakeLists.txt:10:find_package(Boost REQUIRED COMPONENTS system serialization filesystem)
+kalibrlib/src/aslam_cv/aslam_cameras/CMakeLists.txt:12:include_directories(include ${EIGEN3_INCLUDE_DIR} ${Boost_INCLUDE_DIRS})
+kalibrlib/src/aslam_cv/aslam_cameras/CMakeLists.txt:44:  ${Boost_LIBRARIES}
+kalibrlib/src/aslam_cv/aslam_cameras/CMakeLists.txt:45:  ${OpenCV_LIBS}
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/CMakeLists.txt:11:find_package(Eigen3 REQUIRED)
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/CMakeLists.txt:13:# SuiteSparse (CHOLMOD 等)
+kalibrlib/src/aslam_optimizer/sparse_block_matrix/CMakeLists.txt:15:find_package(SuiteSparse REQUIRED)
+kalibrlib/src/python/numpy_eigen/CMakeLists.txt:10:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/python/numpy_eigen/CMakeLists.txt:11:find_package(Eigen3 REQUIRED)
+kalibrlib/src/python/numpy_eigen/CMakeLists.txt:20:include_directories(include ${Boost_INCLUDE_DIRS})
+kalibrlib/src/python/numpy_eigen/CMakeLists.txt:33:target_link_libraries(${PROJECT_NAME} ${Boost_LIBRARIES})
+kalibrlib/src/aslam_cv/aslam_cv_backend/CMakeLists.txt:10:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/aslam_cv/aslam_cv_backend/CMakeLists.txt:12:include_directories(include ${EIGEN3_INCLUDE_DIR} ${Boost_INCLUDE_DIRS})
+kalibrlib/src/aslam_cv/aslam_cv_backend/CMakeLists.txt:23:  ${Boost_LIBRARIES}
+kalibrlib/src/aslam_cv/aslam_cv_error_terms/CMakeLists.txt:10:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/aslam_cv/aslam_cv_error_terms/CMakeLists.txt:15:  ${Boost_INCLUDE_DIRS}
+kalibrlib/src/aslam_nonparametric_estimation/aslam_splines/CMakeLists.txt:9:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/aslam_nonparametric_estimation/aslam_splines/CMakeLists.txt:14:  ${Boost_INCLUDE_DIRS}
+kalibrlib/src/aslam_nonparametric_estimation/aslam_splines/CMakeLists.txt:28:  ${Boost_LIBRARIES}
+kalibrlib/src/aslam_optimizer/aslam_backend/CMakeLists.txt:13:find_package(Boost REQUIRED COMPONENTS system thread)
+kalibrlib/src/aslam_optimizer/aslam_backend/CMakeLists.txt:14:find_package(Eigen3 REQUIRED)
+kalibrlib/src/aslam_optimizer/aslam_backend/CMakeLists.txt:15:find_package(SuiteSparse REQUIRED) # SuiteSparse (CHOLMOD, etc.)
+kalibrlib/src/aslam_optimizer/aslam_backend/CMakeLists.txt:19:  ${Boost_INCLUDE_DIRS}
+kalibrlib/src/aslam_optimizer/aslam_backend/CMakeLists.txt:62:  ${Boost_LIBRARIES}
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/CMakeLists.txt:13:find_package(Eigen3 REQUIRED)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/CMakeLists.txt:14:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/CMakeLists.txt:15:find_package(SuiteSparse REQUIRED)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/CMakeLists.txt:70:  ${Boost_LIBRARIES}
+kalibrlib/src/Schweizer-Messer/sm_common/CMakeLists.txt:12:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/Schweizer-Messer/sm_common/CMakeLists.txt:17:  ${Boost_INCLUDE_DIRS}
+kalibrlib/src/Schweizer-Messer/sm_common/CMakeLists.txt:29:  ${Boost_LIBRARIES}
+kalibrlib/src/Schweizer-Messer/sm_opencv/CMakeLists.txt:12:find_package(Boost REQUIRED COMPONENTS system)
+kalibrlib/src/Schweizer-Messer/sm_opencv/CMakeLists.txt:17:  ${Boost_INCLUDE_DIRS}
+kalibrlib/src/Schweizer-Messer/sm_kinematics/CMakeLists.txt:9:find_package(Boost REQUIRED COMPONENTS system serialization filesystem)
+kalibrlib/src/Schweizer-Messer/sm_kinematics/CMakeLists.txt:11:find_package(Eigen3 REQUIRED)
+kalibrlib/src/Schweizer-Messer/sm_kinematics/CMakeLists.txt:17:include_directories(include ${Boost_INCLUDE_DIRS})
+kalibrlib/src/Schweizer-Messer/sm_kinematics/CMakeLists.txt:41:target_link_libraries(${PROJECT_NAME} ${Boost_LIBRARIES} sm_common sm_eigen sm_boost)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:32:# FindSuiteSparse.cmake - Find SuiteSparse libraries & dependencies.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:36:# SUITESPARSE_FOUND: TRUE iff SuiteSparse and all dependencies have been found.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:37:# SUITESPARSE_INCLUDE_DIRS: Include directories for all SuiteSparse components.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:38:# SUITESPARSE_LIBRARIES: Libraries for all SuiteSparse component libraries and
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:41:#                      SuiteSparse_config.h (>= v4).
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:47:#     on Ubuntu, SUITESPARSE_VERSION is 3.4.0 and found SuiteSparse is a system
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:48:#     install, in which case found version of SuiteSparse cannot be used to link
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:54:#                                search for SuiteSparse includes,
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:57:#                                search for SuiteSparse libraries,
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:61:# SuiteSparse components searched for, the SUITESPARSE_XX variables are the
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:89:# == Multifrontal Sparse QR (SuiteSparseQR)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:94:# == Common configuration for all but CSparse (SuiteSparse version >= 4).
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:99:# == Common configuration for all but CSparse (SuiteSparse version < 4).
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:103:# Optional SuiteSparse Dependencies:
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:110:# FindSuiteSparse was invoked.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:117:# Called if we failed to find SuiteSparse or any of it's required dependencies,
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:136:  if (SuiteSparse_FIND_QUIETLY)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:137:    message(STATUS "Failed to find SuiteSparse - " ${REASON_MSG} ${ARGN})
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:138:  elseif (SuiteSparse_FIND_REQUIRED)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:139:    message(FATAL_ERROR "Failed to find SuiteSparse - " ${REASON_MSG} ${ARGN})
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:143:    message("-- Failed to find SuiteSparse - " ${REASON_MSG} ${ARGN})
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:144:  endif (SuiteSparse_FIND_QUIETLY)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:209:# Wrappers to find_path/library that pass the SuiteSparse search hints/paths.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:241:          "Did not find ${COMPONENT} header (required SuiteSparse component).")
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:244:          "SuiteSparse component).")
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:265:          "Did not find ${COMPONENT} library (required SuiteSparse component).")
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:267:        message(STATUS "Did not find ${COMPONENT} library (optional SuiteSparse "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:276:# Given the number of components of SuiteSparse, and to ensure that the
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:279:# of all variables that must be defined for SuiteSparse to be considered found.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:286:    "Did not find BLAS library (required for SuiteSparse).")
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:294:    "Did not find LAPACK library (required for SuiteSparse).")
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:304:  SUITESPARSEQR REQUIRED FILES SuiteSparseQR.hpp LIBRARIES spqr)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:306:  # SuiteSparseQR may be compiled with Intel Threading Building Blocks,
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:307:  # we assume that if TBB is installed, SuiteSparseQR was compiled with
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:313:      "include location: ${TBB_INCLUDE_DIRS}. Assuming SuiteSparseQR was "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:315:    # Add the TBB libraries to the SuiteSparseQR libraries (the only
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:319:    message(STATUS "Did not find Intel TBB library, assuming SuiteSparseQR was "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:324:# UFconfig / SuiteSparse_config.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:326:# If SuiteSparse version is >= 4 then SuiteSparse_config is required.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:327:# For SuiteSparse 3, UFconfig.h is required.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:329:  SUITESPARSE_CONFIG FILES SuiteSparse_config.h LIBRARIES suitesparseconfig)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:332:  # SuiteSparse_config (SuiteSparse version >= 4) requires librt library for
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:339:        "SuiteSparse_config libraries (required on Linux & Unix [not OSX] if "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:340:        "SuiteSparse is compiled with timing).")
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:343:      message(STATUS "Could not find librt, but found SuiteSparse_config, "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:344:        "assuming that SuiteSparse was compiled without timing.")
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:348:  # Failed to find SuiteSparse_config (>= v4 installs), instead look for
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:356:    "Failed to find either: SuiteSparse_config header & library (should be "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:357:    "present in all SuiteSparse >= v4 installs), or UFconfig header (should "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:358:    "be present in all SuiteSparse < v4 installs).")
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:361:# Extract the SuiteSparse version from the appropriate header (UFconfig.h for
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:362:# <= v3, SuiteSparse_config.h for >= v4).
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:366:  # SuiteSparse version <= 3.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:371:      "information for <= v3 SuiteSparse installs, but UFconfig was found "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:399:  # SuiteSparse version >= 4.
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:401:    ${SUITESPARSE_CONFIG_INCLUDE_DIR}/SuiteSparse_config.h)
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:405:      "information for >= v4 SuiteSparse installs, but SuiteSparse_config was "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:435:# Only mark SuiteSparse as found if all required components and dependencies
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:462:  # As SuiteSparse includes are often all in the same directory, remove any
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:487:# Determine if we are running on Ubuntu with the package install of SuiteSparse
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:503:      # We are on Ubuntu, and the SuiteSparse version matches the broken
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:506:      message(STATUS "Found system install of SuiteSparse "
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:520:  find_package_handle_standard_args(SuiteSparse
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:523:    FAIL_MESSAGE "Failed to find some/all required components of SuiteSparse.")
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:526:  # find SuiteSparse to avoid a confusing autogenerated failure message
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:528:  find_package_handle_standard_args(SuiteSparse
+kalibrlib/src/aslam_optimizer/aslam_backend_expressions/cmake/FindSuiteSparse.cmake:530:    FAIL_MESSAGE "Failed to find some/all required components of SuiteSparse.")
+kalibrlib/src/python/aslam_cv_python/CMakeLists.txt:7:find_package(Boost REQUIRED COMPONENTS serialization) 
+kalibrlib/src/python/aslam_cv_python/CMakeLists.txt:44:  ${Boost_LIBRARIES}
+kalibrlib/src/Schweizer-Messer/sm_matrix_archive/CMakeLists.txt:9:find_package(Boost REQUIRED COMPONENTS system filesystem)
+kalibrlib/src/Schweizer-Messer/sm_matrix_archive/CMakeLists.txt:10:find_package(Eigen3 REQUIRED)
+kalibrlib/src/Schweizer-Messer/sm_matrix_archive/CMakeLists.txt:14:include_directories(include ${EIGEN3_INCLUDE_DIRS} ${Boost_INCLUDE_DIRS})
+kalibrlib/src/Schweizer-Messer/sm_matrix_archive/CMakeLists.txt:24:target_link_libraries(${PROJECT_NAME} ${Boost_LIBRARIES} pthread sm_common)
+kalibrlib/src/Schweizer-Messer/sm_property_tree/CMakeLists.txt:10:find_package(Boost REQUIRED COMPONENTS system filesystem)
+kalibrlib/src/Schweizer-Messer/sm_property_tree/CMakeLists.txt:12:include_directories(include ${Boost_INCLUDE_DIRS})
+kalibrlib/src/Schweizer-Messer/sm_property_tree/CMakeLists.txt:20:  src/BoostPropertyTreeImplementation.cpp
+kalibrlib/src/Schweizer-Messer/sm_property_tree/CMakeLists.txt:21:  src/BoostPropertyTree.cpp
+kalibrlib/src/Schweizer-Messer/sm_property_tree/CMakeLists.txt:23:  src/BoostPropertyTreeSupport.cpp
+kalibrlib/src/Schweizer-Messer/sm_property_tree/CMakeLists.txt:26:target_link_libraries(${PROJECT_NAME} ${Boost_LIBRARIES} pthread sm_common)
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:32:# FindSuiteSparse.cmake - Find SuiteSparse libraries & dependencies.
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:36:# SUITESPARSE_FOUND: TRUE iff SuiteSparse and all dependencies have been found.
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:37:# SUITESPARSE_INCLUDE_DIRS: Include directories for all SuiteSparse components.
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:38:# SUITESPARSE_LIBRARIES: Libraries for all SuiteSparse component libraries and
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:41:#                      SuiteSparse_config.h (>= v4).
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:47:#     on Ubuntu, SUITESPARSE_VERSION is 3.4.0 and found SuiteSparse is a system
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:48:#     install, in which case found version of SuiteSparse cannot be used to link
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:54:#                                search for SuiteSparse includes,
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:57:#                                search for SuiteSparse libraries,
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:61:# SuiteSparse components searched for, the SUITESPARSE_XX variables are the
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:89:# == Multifrontal Sparse QR (SuiteSparseQR)
+kalibrlib/src/aslam_optimizer/aslam_backend/cmake/FindSuiteSparse.cmake:94:# == Common configuration for all but CSparse (SuiteSparse version >= 4).

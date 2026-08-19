@@ -1,0 +1,39 @@
+conda-forge/linux-64                                        Using cache
+conda-forge/noarch                                          Using cache
+
+Pinned packages:
+
+  - python=3.12
+
+
+Transaction
+
+  Prefix: /data/cjg/micromamba/envs/worldwarp
+
+  Updating specs:
+
+   - libboost-python-devel=1.85.0
+
+
+  Package                  Version  Build            Channel         Size
+───────────────────────────────────────────────────────────────────────────
+  Install:
+───────────────────────────────────────────────────────────────────────────
+
+  + libboost-python-devel   1.85.0  py312h9cebb41_4  conda-forge     22kB
+
+  Summary:
+
+  Install: 1 packages
+
+  Total download: 22kB
+
+───────────────────────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Linking libboost-python-devel-1.85.0-py312h9cebb41_4
+
+Transaction finished
+

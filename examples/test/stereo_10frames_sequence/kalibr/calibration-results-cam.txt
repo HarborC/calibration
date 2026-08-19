@@ -1,0 +1,30 @@
+Calibration results 
+====================
+Camera-system parameters:
+cam0 (/camera_0/image_compressed):
+    type: <class 'libaslam_cv_python.OmniCameraGeometry'>
+    distortion: [] +- []
+    projection: [  1.73390482 729.69886597 730.4917494  640.27852721 353.80796564] +- [0.00435956 2.10037923 2.04142458 0.70886087 0.32842017]
+    reprojection error: [-0.000045, 0.000002] +- [1.128582, 1.119608]
+
+cam1 (/camera_1/image_compressed):
+    type: <class 'libaslam_cv_python.OmniCameraGeometry'>
+    distortion: [] +- []
+    projection: [  1.77043737 743.53153149 744.03197486 640.62388132 354.80204155] +- [0.00473554 2.18626321 2.18194937 0.59810532 0.34212453]
+    reprojection error: [0.000030, -0.000033] +- [0.431236, 0.683118]
+
+baseline T_1_0:
+    q: [-0.00202983  0.70786122 -0.00025778  0.70634858] +- [0.00121109 0.00212335 0.00112549]
+    t: [-0.01551015  0.00030072 -0.01587567] +- [0.00046122 0.00026592 0.0004958 ]
+
+
+
+Target configuration
+====================
+
+  Type: aprilgrid
+  Tags: 
+    Rows: 6
+    Cols: 6
+    Size: 0.055 [m]
+    Spacing 0.0165 [m]

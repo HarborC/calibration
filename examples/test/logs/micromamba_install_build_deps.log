@@ -1,0 +1,1720 @@
+
+Pinned packages:
+
+  - python=3.12
+
+
+Transaction
+
+  Prefix: /data/cjg/micromamba/envs/worldwarp
+
+  Updating specs:
+
+   - cmake
+   - eigen
+   - suitesparse
+   - libopencv
+   - boost-cpp
+   - tbb
+   - openblas
+
+
+  Package                                      Version  Build                      Channel           Size
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Install:
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  + _x86_64-microarch-level                          4  3_x86_64_v4                conda-forge       10kB
+  + alsa-lib                                  1.2.16.1  hb03c661_0                 conda-forge      592kB
+  + aom                                          3.9.1  hac33072_0                 conda-forge        3MB
+  + boost-cpp                                   1.85.0  h3c6214e_4                 conda-forge       18kB
+  + c-ares                                      1.34.8  h280c20c_1                 conda-forge      227kB
+  + cairo                                       1.18.4  h3394656_0                 conda-forge      978kB
+  + cmake                                        4.4.2  hff7ac6b_1                 conda-forge       26MB
+  + dav1d                                        1.2.1  hd590300_0                 conda-forge      760kB
+  + dbus                                        1.16.2  h24cb091_1                 conda-forge     Cached
+  + eigen                                        5.0.1  hc65338a_0                 conda-forge        1MB
+  + ffmpeg                                       8.0.1  gpl_hf567e27_908           conda-forge       13MB
+  + font-ttf-dejavu-sans-mono                     2.37  hab24e00_0                 conda-forge     Cached
+  + font-ttf-inconsolata                         3.000  h77eed37_0                 conda-forge     Cached
+  + font-ttf-source-code-pro                     2.038  h77eed37_0                 conda-forge     Cached
+  + font-ttf-ubuntu                               0.83  h77eed37_3                 conda-forge     Cached
+  + fontconfig                                  2.17.1  h27c8c51_0                 conda-forge      271kB
+  + fonts-conda-ecosystem                            1  0                          conda-forge     Cached
+  + fonts-conda-forge                                1  hc364b38_1                 conda-forge     Cached
+  + freeglut                                     3.2.2  h215f996_4                 conda-forge      146kB
+  + freetype                                    2.14.3  ha770c72_2                 conda-forge      175kB
+  + fribidi                                     1.0.16  hb03c661_1                 conda-forge       62kB
+  + gdk-pixbuf                                  2.44.8  h68053f1_0                 conda-forge      580kB
+  + glslang                                     16.5.0  h718be3e_1                 conda-forge        1MB
+  + gmp                                          6.3.0  hfd2156b_3                 conda-forge      493kB
+  + graphite2                                   1.3.15  h54a6638_1                 conda-forge      103kB
+  + harfbuzz                                    12.2.0  h15599e2_0                 conda-forge        2MB
+  + hdf5                                        1.14.6  nompi_h19486de_110         conda-forge        4MB
+  + imath                                        3.2.2  hde8ca8f_0                 conda-forge      160kB
+  + intel-gmmlib                               22.10.0  hb700be7_0                 conda-forge        1MB
+  + intel-media-driver                          25.3.4  hecca717_0                 conda-forge        8MB
+  + jasper                                       4.2.9  h1588d4d_1                 conda-forge      684kB
+  + keyutils                                     1.6.3  h7cc23a3_1                 conda-forge      135kB
+  + krb5                                        1.22.2  hbc21106_2                 conda-forge        1MB
+  + lame                                         3.100  h166bdaf_1003              conda-forge      508kB
+  + lerc                                         4.2.0  hdb68285_0                 conda-forge      271kB
+  + level-zero                                  1.29.0  hb700be7_0                 conda-forge      876kB
+  + libabseil                               20250512.1  cxx17_hba17884_0           conda-forge        1MB
+  + libaec                                       1.1.5  h088129d_0                 conda-forge       37kB
+  + libamd                                       3.3.3  haaf9dc3_7100102           conda-forge       50kB
+  + libass                                      0.17.4  h96ad9f0_0                 conda-forge      152kB
+  + libavif16                                    1.3.0  h6395336_2                 conda-forge      139kB
+  + libblas                                     3.11.0  9_h4a7cf45_openblas        conda-forge       18kB
+  + libboost                                    1.85.0  h0ccab89_4                 conda-forge        3MB
+  + libboost-devel                              1.85.0  h00ab1b0_4                 conda-forge       41kB
+  + libboost-headers                            1.85.0  ha770c72_4                 conda-forge       14MB
+  + libbrotlicommon                              1.2.0  h39a168f_3                 conda-forge       80kB
+  + libbrotlidec                                 1.2.0  ha411449_3                 conda-forge       35kB
+  + libbrotlienc                                 1.2.0  h018ffa1_3                 conda-forge      299kB
+  + libbtf                                       2.3.2  h32481e8_7100102           conda-forge       28kB
+  + libcamd                                      3.3.3  h32481e8_7100102           conda-forge       47kB
+  + libcap                                        2.78  h084b8d7_1                 conda-forge      124kB
+  + libcblas                                    3.11.0  9_h0358290_openblas        conda-forge       18kB
+  + libccolamd                                   3.3.4  h32481e8_7100102           conda-forge       43kB
+  + libcholmod                                   5.3.1  h59ddab4_7100102           conda-forge        1MB
+  + libcolamd                                    3.3.4  h32481e8_7100102           conda-forge       34kB
+  + libcurl                                     8.21.0  hcf29cc6_1                 conda-forge      479kB
+  + libcxsparse                                  4.4.1  h32481e8_7100102           conda-forge      121kB
+  + libdeflate                                    1.25  hd45a770_1                 conda-forge       74kB
+  + libdrm                                     2.4.129  h7cc23a3_0                 conda-forge      313kB
+  + libedit                               3.1.20250104  pl5321h373387f_1           conda-forge      135kB
+  + libegl                                       1.7.0  ha4b6fd6_3                 conda-forge       46kB
+  + libev                                         4.33  h280c20c_3                 conda-forge       43kB
+  + libflac                                      1.5.0  he200343_1                 conda-forge      425kB
+  + libfreetype                                 2.14.3  ha770c72_2                 conda-forge        8kB
+  + libfreetype6                                2.14.3  h5e6c136_2                 conda-forge      388kB
+  + libgfortran                                 15.2.0  h69a702a_20                conda-forge       28kB
+  + libgfortran5                                15.2.0  h68bc16d_20                conda-forge        2MB
+  + libgl                                        1.7.0  ha4b6fd6_3                 conda-forge      133kB
+  + libglib                                     2.88.3  h0d30a3d_0                 conda-forge        5MB
+  + libglu                                       9.0.3  h5888daf_1                 conda-forge     Cached
+  + libglvnd                                     1.7.0  ha4b6fd6_3                 conda-forge     Cached
+  + libglx                                       1.7.0  ha4b6fd6_3                 conda-forge       77kB
+  + libhwloc                                    2.13.0  default_he001693_1000      conda-forge        2MB
+  + libhwy                                       1.4.0  h3a9caae_0                 conda-forge        1MB
+  + libiconv                                      1.18  h3b78370_2                 conda-forge     Cached
+  + libjpeg-turbo                                3.2.0  hb03c661_1                 conda-forge      650kB
+  + libjxl                                      0.11.2  h174a0a3_1                 conda-forge        2MB
+  + libklu                                       2.3.5  hf24d653_7100102           conda-forge      146kB
+  + liblapack                                   3.11.0  9_h47877c9_openblas        conda-forge       18kB
+  + liblapacke                                  3.11.0  9_h6ae95b6_openblas        conda-forge       18kB
+  + libldl                                       3.3.2  h32481e8_7100102           conda-forge       24kB
+  + liblzma-devel                                5.8.3  hb03c661_1                 conda-forge      492kB
+  + libnghttp2                                  1.68.1  h877daf1_0                 conda-forge      663kB
+  + libopenblas                                 0.3.34  pthreads_h94d23a6_0        conda-forge        6MB
+  + libopencv                                   4.12.0  headless_py311ha740019_12  conda-forge       32MB
+  + libopengl                                    1.7.0  ha4b6fd6_3                 conda-forge     Cached
+  + libopenvino                               2025.4.1  hb56ce9e_1                 conda-forge        7MB
+  + libopenvino-auto-batch-plugin             2025.4.1  hd85de46_1                 conda-forge      115kB
+  + libopenvino-auto-plugin                   2025.4.1  hd85de46_1                 conda-forge      250kB
+  + libopenvino-hetero-plugin                 2025.4.1  hd41364c_1                 conda-forge      212kB
+  + libopenvino-intel-cpu-plugin              2025.4.1  hb56ce9e_1                 conda-forge       13MB
+  + libopenvino-intel-gpu-plugin              2025.4.1  hb56ce9e_1                 conda-forge       11MB
+  + libopenvino-intel-npu-plugin              2025.4.1  hb56ce9e_1                 conda-forge        2MB
+  + libopenvino-ir-frontend                   2025.4.1  hd41364c_1                 conda-forge      200kB
+  + libopenvino-onnx-frontend                 2025.4.1  h1862bb8_1                 conda-forge        2MB
+  + libopenvino-paddle-frontend               2025.4.1  h1862bb8_1                 conda-forge      745kB
+  + libopenvino-pytorch-frontend              2025.4.1  hecca717_1                 conda-forge        1MB
+  + libopenvino-tensorflow-frontend           2025.4.1  h0767aad_1                 conda-forge        1MB
+  + libopenvino-tensorflow-lite-frontend      2025.4.1  hecca717_1                 conda-forge      496kB
+  + libparu                                      1.0.0  h17147ab_7100102           conda-forge       93kB
+  + libpciaccess                                  0.19  hb03c661_1                 conda-forge       30kB
+  + libpng                                      1.6.58  h922cc85_1                 conda-forge      317kB
+  + libprotobuf                                 6.31.1  hfb7daa7_5                 conda-forge        4MB
+  + librbio                                      4.3.4  h32481e8_7100102           conda-forge       48kB
+  + librsvg                                     2.60.2  h61e6d4b_0                 conda-forge        4MB
+  + libsndfile                                   1.2.2  hc7d488a_2                 conda-forge      356kB
+  + libspex                                      3.2.3  had10066_7100102           conda-forge       81kB
+  + libspqr                                      4.3.4  h852d39f_7100102           conda-forge      218kB
+  + libssh2                                     1.11.1  h6154650_1                 conda-forge      306kB
+  + libstdcxx-ng                                15.2.0  hdf11a46_16                conda-forge     Cached
+  + libsuitesparseconfig                        7.10.1  h92d6892_7100102           conda-forge       43kB
+  + libsystemd0                                  261.2  h6f4a2f1_0                 conda-forge      564kB
+  + libtiff                                      4.7.2  h9d88235_0                 conda-forge      452kB
+  + libudev1                                     261.2  h6f4a2f1_0                 conda-forge      184kB
+  + libumfpack                                   6.3.5  heb53515_7100102           conda-forge      434kB
+  + libunwind                                    1.8.3  h65a8314_0                 conda-forge       76kB
+  + liburing                                      2.14  hb700be7_0                 conda-forge      154kB
+  + libusb                                      1.0.29  h73b1eb8_0                 conda-forge       90kB
+  + libuv                                       1.52.1  h280c20c_1                 conda-forge      420kB
+  + libva                                       2.24.1  he1eb515_0                 conda-forge      223kB
+  + libvorbis                                    1.3.7  h54a6638_2                 conda-forge      286kB
+  + libvpl                                      2.15.0  h54a6638_1                 conda-forge      288kB
+  + libvpx                                      1.15.2  hecca717_0                 conda-forge        1MB
+  + libvulkan-loader                         1.4.357.0  h5279c79_0                 conda-forge      203kB
+  + libwebp-base                                 1.6.0  hd42ef1d_1                 conda-forge      428kB
+  + libxcb                                      1.17.0  h8a09558_0                 conda-forge      396kB
+  + libxkbcommon                                1.13.2  hca5e8e5_0                 conda-forge      851kB
+  + libxml2                                     2.15.1  h26afc86_0                 conda-forge       45kB
+  + libxml2-16                                  2.15.1  ha9997c6_0                 conda-forge      556kB
+  + metis                                        5.1.0  hd0bcaf9_1007              conda-forge        4MB
+  + mpfr                                         4.2.2  he0a73b1_0                 conda-forge      730kB
+  + mpg123                                      1.32.9  h8142553_0                 conda-forge      487kB
+  + numpy                                        2.5.2  py312h33ff503_0            conda-forge        9MB
+  + ocl-icd                                      2.3.4  hb03c661_1                 conda-forge      110kB
+  + openblas                                    0.3.34  pthreads_h6ec200e_0        conda-forge        6MB
+  + opencl-headers                          2025.06.13  hecca717_0                 conda-forge       56kB
+  + openexr                                     3.4.14  h6de6307_0                 conda-forge        1MB
+  + openh264                                     2.6.0  h65dd3cf_1                 conda-forge      726kB
+  + openjph                                     0.31.0  h8d634f6_0                 conda-forge      295kB
+  + pango                                       1.56.4  hadf4263_0                 conda-forge      455kB
+  + pcre2                                        10.47  haa7fec5_0                 conda-forge     Cached
+  + pixman                                      0.46.4  h54a6638_3                 conda-forge      377kB
+  + pthread-stubs                                  0.4  hb03c661_1003              conda-forge        9kB
+  + pugixml                                       1.15  h3f63f65_0                 conda-forge      118kB
+  + pulseaudio-client                             17.0  h9a6aba3_3                 conda-forge      751kB
+  + python_abi                                    3.12  8_cp312                    conda-forge        7kB
+  + rav1e                                        0.7.1  h8fae777_3                 conda-forge        5MB
+  + rhash                                        1.4.6  hb03c661_2                 conda-forge      195kB
+  + sdl2                                       2.32.56  h54a6638_0                 conda-forge      589kB
+  + sdl3                                        3.4.14  hdeec2a5_0                 conda-forge        2MB
+  + shaderc                                     2025.5  h718be3e_1                 conda-forge      114kB
+  + snappy                                       1.2.2  h03e3b7b_1                 conda-forge       46kB
+  + spirv-tools                                 2026.3  hb700be7_0                 conda-forge        3MB
+  + suitesparse                                 7.10.1  ha0f6916_7100102           conda-forge       12kB
+  + svt-av1                                      3.1.2  hecca717_0                 conda-forge        3MB
+  + tbb                                       2023.0.0  hab88423_2                 conda-forge      182kB
+  + wayland                                     1.26.0  hd6090a7_0                 conda-forge      341kB
+  + wayland-protocols                             1.49  hd8ed1ab_0                 conda-forge      148kB
+  + x264                                    1!164.3095  h166bdaf_2                 conda-forge      898kB
+  + x265                                           3.5  h924138e_3                 conda-forge        3MB
+  + xkeyboard-config                              2.48  h280c20c_0                 conda-forge      442kB
+  + xorg-libice                                  1.1.2  h280c20c_0                 conda-forge       63kB
+  + xorg-libsm                                   1.2.6  he73a12e_0                 conda-forge     Cached
+  + xorg-libx11                                 1.8.13  he1eb515_0                 conda-forge      840kB
+  + xorg-libxau                                 1.0.12  hb03c661_2                 conda-forge       16kB
+  + xorg-libxcursor                              1.2.3  hb9d3cd8_0                 conda-forge       33kB
+  + xorg-libxdmcp                                1.1.5  hb03c661_2                 conda-forge       21kB
+  + xorg-libxext                                 1.3.7  hb03c661_0                 conda-forge       50kB
+  + xorg-libxfixes                               6.0.2  hb03c661_0                 conda-forge       20kB
+  + xorg-libxi                                   1.8.3  hb03c661_0                 conda-forge       48kB
+  + xorg-libxrandr                               1.5.5  hb03c661_0                 conda-forge       30kB
+  + xorg-libxrender                             0.9.12  hb9d3cd8_0                 conda-forge       33kB
+  + xorg-libxscrnsaver                           1.2.4  hb9d3cd8_0                 conda-forge       14kB
+  + xorg-libxtst                                 1.2.5  hb9d3cd8_3                 conda-forge       33kB
+  + xorg-libxxf86vm                              1.1.7  hb03c661_0                 conda-forge       19kB
+  + xz                                           5.8.3  ha02ee65_1                 conda-forge       24kB
+  + xz-gpl-tools                                 5.8.3  ha02ee65_1                 conda-forge       40kB
+  + xz-tools                                     5.8.3  hb03c661_1                 conda-forge       96kB
+
+  Upgrade:
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  - libexpat                                     2.7.3  hecca717_0                 conda-forge     Cached
+  + libexpat                                     2.8.1  hecca717_1                 conda-forge     Cached
+  - liblzma                                      5.8.1  hb9d3cd8_2                 conda-forge     Cached
+  + liblzma                                      5.8.3  hb03c661_1                 conda-forge      113kB
+  - libsqlite                                   3.51.1  hf4e2dac_1                 conda-forge     Cached
+  + libsqlite                                   3.53.4  h0c1763c_0                 conda-forge      960kB
+  - libzlib                                      1.3.1  hb9d3cd8_2                 conda-forge     Cached
+  + libzlib                                      1.3.2  h25fd6f3_3                 conda-forge     Cached
+  - ncurses                                        6.5  h2d0b736_3                 conda-forge     Cached
+  + ncurses                                        6.6  hdb14827_1                 conda-forge      911kB
+
+  Downgrade:
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  - icu                                           78.1  h33c6efd_0                 conda-forge     Cached
+  + icu                                           75.1  he02047a_0                 conda-forge     Cached
+
+  Summary:
+
+  Install: 178 packages
+  Upgrade: 5 packages
+  Downgrade: 1 packages
+
+  Total download: 246MB
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Unlinking libzlib-1.3.1-hb9d3cd8_2
+Unlinking libexpat-2.7.3-hecca717_0
+Unlinking liblzma-5.8.1-hb9d3cd8_2
+Unlinking ncurses-6.5-h2d0b736_3
+Unlinking icu-78.1-h33c6efd_0
+Unlinking libsqlite-3.51.1-hf4e2dac_1
+Linking libboost-headers-1.85.0-ha770c72_4
+Linking eigen-5.0.1-hc65338a_0
+Linking libstdcxx-ng-15.2.0-hdf11a46_16
+Linking libzlib-1.3.2-h25fd6f3_3
+Linking libexpat-2.8.1-hecca717_1
+Linking liblzma-5.8.3-hb03c661_1
+Linking ncurses-6.6-hdb14827_1
+Linking pthread-stubs-0.4-hb03c661_1003
+Linking xorg-libxau-1.0.12-hb03c661_2
+Linking xorg-libxdmcp-1.1.5-hb03c661_2
+Linking libgfortran5-15.2.0-h68bc16d_20
+Linking gmp-6.3.0-hfd2156b_3
+Linking dav1d-1.2.1-hd590300_0
+Linking libvpx-1.15.2-hecca717_0
+Linking svt-av1-3.1.2-hecca717_0
+Linking rav1e-0.7.1-h8fae777_3
+Linking libaec-1.1.5-h088129d_0
+Linking libiconv-1.18-h3b78370_2
+Linking libjpeg-turbo-3.2.0-hb03c661_1
+Linking pugixml-1.15-h3f63f65_0
+Linking libabseil-20250512.1-cxx17_hba17884_0
+Linking libwebp-base-1.6.0-hd42ef1d_1
+Linking libbrotlicommon-1.2.0-h39a168f_3
+Linking fribidi-1.0.16-hb03c661_1
+Linking libglvnd-1.7.0-ha4b6fd6_3
+Linking alsa-lib-1.2.16.1-hb03c661_0
+Linking libvorbis-1.3.7-h54a6638_2
+Linking openh264-2.6.0-h65dd3cf_1
+Linking lame-3.100-h166bdaf_1003
+Linking x264-1!164.3095-h166bdaf_2
+Linking libuv-1.52.1-h280c20c_1
+Linking rhash-1.4.6-hb03c661_2
+Linking pixman-0.46.4-h54a6638_3
+Linking spirv-tools-2026.3-hb700be7_0
+Linking libunwind-1.8.3-h65a8314_0
+Linking liburing-2.14-hb700be7_0
+Linking libdeflate-1.25-hd45a770_1
+Linking libcap-2.78-h084b8d7_1
+Linking lerc-4.2.0-hdb68285_0
+Linking snappy-1.2.2-h03e3b7b_1
+Linking level-zero-1.29.0-hb700be7_0
+Linking c-ares-1.34.8-h280c20c_1
+Linking libev-4.33-h280c20c_3
+Linking libpciaccess-0.19-hb03c661_1
+Linking keyutils-1.6.3-h7cc23a3_1
+Linking intel-gmmlib-22.10.0-hb700be7_0
+Linking metis-5.1.0-hd0bcaf9_1007
+Linking libhwy-1.4.0-h3a9caae_0
+Linking graphite2-1.3.15-h54a6638_1
+Linking xorg-libice-1.1.2-h280c20c_0
+Linking opencl-headers-2025.06.13-hecca717_0
+Linking mpg123-1.32.9-h8142553_0
+Linking x265-3.5-h924138e_3
+Linking aom-3.9.1-hac33072_0
+Linking icu-75.1-he02047a_0
+Linking libssh2-1.11.1-h6154650_1
+Linking pcre2-10.47-haa7fec5_0
+Linking libpng-1.6.58-h922cc85_1
+Linking libsqlite-3.53.4-h0c1763c_0
+Linking imath-3.2.2-hde8ca8f_0
+Linking wayland-1.26.0-hd6090a7_0
+Linking xz-tools-5.8.3-hb03c661_1
+Linking xz-gpl-tools-5.8.3-ha02ee65_1
+Linking liblzma-devel-5.8.3-hb03c661_1
+Linking libedit-3.1.20250104-pl5321h373387f_1
+Linking libxcb-1.17.0-h8a09558_0
+Linking libgfortran-15.2.0-h69a702a_20
+Linking mpfr-4.2.2-he0a73b1_0
+Linking libflac-1.5.0-he200343_1
+Linking libprotobuf-6.31.1-hfb7daa7_5
+Linking libbrotlienc-1.2.0-h018ffa1_3
+Linking libbrotlidec-1.2.0-ha411449_3
+Linking libopengl-1.7.0-ha4b6fd6_3
+Linking libegl-1.7.0-ha4b6fd6_3
+Linking glslang-16.5.0-h718be3e_1
+Linking libudev1-261.2-h6f4a2f1_0
+Linking libsystemd0-261.2-h6f4a2f1_0
+Linking libtiff-4.7.2-h9d88235_0
+Linking libnghttp2-1.68.1-h877daf1_0
+Linking libdrm-2.4.129-h7cc23a3_0
+Linking xorg-libsm-1.2.6-he73a12e_0
+Linking ocl-icd-2.3.4-hb03c661_1
+Linking libavif16-1.3.0-h6395336_2
+Linking libxml2-16-2.15.1-ha9997c6_0
+Linking libglib-2.88.3-h0d30a3d_0
+Linking libfreetype6-2.14.3-h5e6c136_2
+Linking xz-5.8.3-ha02ee65_1
+Linking krb5-1.22.2-hbc21106_2
+Linking xorg-libx11-1.8.13-he1eb515_0
+Linking libopenblas-0.3.34-pthreads_h94d23a6_0
+Linking libsndfile-1.2.2-hc7d488a_2
+Linking libjxl-0.11.2-h174a0a3_1
+Linking libglu-9.0.3-h5888daf_1
+Linking shaderc-2025.5-h718be3e_1
+Linking libusb-1.0.29-h73b1eb8_0
+Linking openjph-0.31.0-h8d634f6_0
+Linking libxml2-2.15.1-h26afc86_0
+Linking gdk-pixbuf-2.44.8-h68053f1_0
+
+Linking dbus-1.16.2-h24cb091_1
+Linking libfreetype-2.14.3-ha770c72_2
+Linking libboost-1.85.0-h0ccab89_4
+Linking libcurl-8.21.0-hcf29cc6_1
+Linking xkeyboard-config-2.48-h280c20c_0
+Linking libglx-1.7.0-ha4b6fd6_3
+Linking xorg-libxfixes-6.0.2-hb03c661_0
+Linking xorg-libxext-1.3.7-hb03c661_0
+Linking xorg-libxrender-0.9.12-hb9d3cd8_0
+Linking libblas-3.11.0-9_h4a7cf45_openblas
+Linking openblas-0.3.34-pthreads_h6ec200e_0
+Linking openexr-3.4.14-h6de6307_0
+Linking libhwloc-2.13.0-default_he001693_1000
+Linking pulseaudio-client-17.0-h9a6aba3_3
+Linking fontconfig-2.17.1-h27c8c51_0
+Linking freetype-2.14.3-ha770c72_2
+Linking libboost-devel-1.85.0-h00ab1b0_4
+Linking hdf5-1.14.6-nompi_h19486de_110
+Linking cmake-4.4.2-hff7ac6b_1
+Linking libxkbcommon-1.13.2-hca5e8e5_0
+Linking libgl-1.7.0-ha4b6fd6_3
+Linking xorg-libxscrnsaver-1.2.4-hb9d3cd8_0
+Linking xorg-libxi-1.8.3-hb03c661_0
+Linking xorg-libxxf86vm-1.1.7-hb03c661_0
+Linking xorg-libxcursor-1.2.3-hb9d3cd8_0
+Linking xorg-libxrandr-1.5.5-hb03c661_0
+Linking libcblas-3.11.0-9_h0358290_openblas
+Linking liblapack-3.11.0-9_h47877c9_openblas
+Linking tbb-2023.0.0-hab88423_2
+Linking boost-cpp-1.85.0-h3c6214e_4
+Linking xorg-libxtst-1.2.5-hb9d3cd8_3
+Linking freeglut-3.2.2-h215f996_4
+Linking libvulkan-loader-1.4.357.0-h5279c79_0
+Linking liblapacke-3.11.0-9_h6ae95b6_openblas
+Linking libopenvino-2025.4.1-hb56ce9e_1
+Linking jasper-4.2.9-h1588d4d_1
+Linking sdl3-3.4.14-hdeec2a5_0
+Linking libopenvino-auto-batch-plugin-2025.4.1-hd85de46_1
+Linking libopenvino-auto-plugin-2025.4.1-hd85de46_1
+Linking libopenvino-hetero-plugin-2025.4.1-hd41364c_1
+Linking libopenvino-intel-cpu-plugin-2025.4.1-hb56ce9e_1
+Linking libopenvino-intel-gpu-plugin-2025.4.1-hb56ce9e_1
+Linking libopenvino-intel-npu-plugin-2025.4.1-hb56ce9e_1
+Linking libopenvino-ir-frontend-2025.4.1-hd41364c_1
+Linking libopenvino-onnx-frontend-2025.4.1-h1862bb8_1
+Linking libopenvino-paddle-frontend-2025.4.1-h1862bb8_1
+Linking libopenvino-pytorch-frontend-2025.4.1-hecca717_1
+Linking libopenvino-tensorflow-frontend-2025.4.1-h0767aad_1
+Linking libopenvino-tensorflow-lite-frontend-2025.4.1-hecca717_1
+Linking sdl2-2.32.56-h54a6638_0
+Linking font-ttf-dejavu-sans-mono-2.37-hab24e00_0
+Linking font-ttf-ubuntu-0.83-h77eed37_3
+Linking font-ttf-inconsolata-3.000-h77eed37_0
+Linking font-ttf-source-code-pro-2.038-h77eed37_0
+Linking _x86_64-microarch-level-4-3_x86_64_v4
+Linking python_abi-3.12-8_cp312
+Linking wayland-protocols-1.49-hd8ed1ab_0
+Linking fonts-conda-forge-1-hc364b38_1
+Linking fonts-conda-ecosystem-1-0
+Linking libsuitesparseconfig-7.10.1-h92d6892_7100102
+Linking numpy-2.5.2-py312h33ff503_0
+warning  libmamba [numpy-2.5.2-py312h33ff503_0] The following files were already present in the environment:
+    - bin/f2py
+    - bin/numpy-config
+    - lib/python3.12/site-packages/numpy/__config__.py
+    - lib/python3.12/site-packages/numpy/__config__.pyi
+    - lib/python3.12/site-packages/numpy/__init__.cython-30.pxd
+    - lib/python3.12/site-packages/numpy/__init__.pxd
+    - lib/python3.12/site-packages/numpy/__init__.py
+    - lib/python3.12/site-packages/numpy/__init__.pyi
+    - lib/python3.12/site-packages/numpy/__pycache__/__config__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/_array_api_info.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/_configtool.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/_distributor_init.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/_expired_attrs_2_0.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/_globals.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/_pytesttester.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/conftest.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/dtypes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/exceptions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/matlib.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/__pycache__/version.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_array_api_info.py
+    - lib/python3.12/site-packages/numpy/_array_api_info.pyi
+    - lib/python3.12/site-packages/numpy/_configtool.py
+    - lib/python3.12/site-packages/numpy/_configtool.pyi
+    - lib/python3.12/site-packages/numpy/_core/__init__.py
+    - lib/python3.12/site-packages/numpy/_core/__init__.pyi
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_add_newdocs.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_add_newdocs_scalars.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_asarray.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_dtype.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_dtype_ctypes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_exceptions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_internal.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_methods.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_string_helpers.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_type_aliases.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/_ufunc_config.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/arrayprint.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/cversions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/defchararray.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/einsumfunc.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/fromnumeric.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/function_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/getlimits.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/memmap.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/multiarray.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/numeric.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/numerictypes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/overrides.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/printoptions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/records.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/shape_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/strings.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/__pycache__/umath.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/_add_newdocs.py
+    - lib/python3.12/site-packages/numpy/_core/_add_newdocs.pyi
+    - lib/python3.12/site-packages/numpy/_core/_add_newdocs_scalars.py
+    - lib/python3.12/site-packages/numpy/_core/_add_newdocs_scalars.pyi
+    - lib/python3.12/site-packages/numpy/_core/_asarray.py
+    - lib/python3.12/site-packages/numpy/_core/_asarray.pyi
+    - lib/python3.12/site-packages/numpy/_core/_dtype.py
+    - lib/python3.12/site-packages/numpy/_core/_dtype.pyi
+    - lib/python3.12/site-packages/numpy/_core/_dtype_ctypes.py
+    - lib/python3.12/site-packages/numpy/_core/_dtype_ctypes.pyi
+    - lib/python3.12/site-packages/numpy/_core/_exceptions.py
+    - lib/python3.12/site-packages/numpy/_core/_exceptions.pyi
+    - lib/python3.12/site-packages/numpy/_core/_internal.py
+    - lib/python3.12/site-packages/numpy/_core/_internal.pyi
+    - lib/python3.12/site-packages/numpy/_core/_methods.py
+    - lib/python3.12/site-packages/numpy/_core/_methods.pyi
+    - lib/python3.12/site-packages/numpy/_core/_multiarray_tests.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/_core/_operand_flag_tests.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/_core/_rational_tests.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/_core/_simd.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/_core/_simd.pyi
+    - lib/python3.12/site-packages/numpy/_core/_string_helpers.py
+    - lib/python3.12/site-packages/numpy/_core/_string_helpers.pyi
+    - lib/python3.12/site-packages/numpy/_core/_struct_ufunc_tests.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/_core/_type_aliases.py
+    - lib/python3.12/site-packages/numpy/_core/_type_aliases.pyi
+    - lib/python3.12/site-packages/numpy/_core/_ufunc_config.py
+    - lib/python3.12/site-packages/numpy/_core/_ufunc_config.pyi
+    - lib/python3.12/site-packages/numpy/_core/_umath_tests.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/_core/_umath_tests.pyi
+    - lib/python3.12/site-packages/numpy/_core/arrayprint.py
+    - lib/python3.12/site-packages/numpy/_core/arrayprint.pyi
+    - lib/python3.12/site-packages/numpy/_core/cversions.py
+    - lib/python3.12/site-packages/numpy/_core/defchararray.py
+    - lib/python3.12/site-packages/numpy/_core/defchararray.pyi
+    - lib/python3.12/site-packages/numpy/_core/einsumfunc.py
+    - lib/python3.12/site-packages/numpy/_core/einsumfunc.pyi
+    - lib/python3.12/site-packages/numpy/_core/fromnumeric.py
+    - lib/python3.12/site-packages/numpy/_core/fromnumeric.pyi
+    - lib/python3.12/site-packages/numpy/_core/function_base.py
+    - lib/python3.12/site-packages/numpy/_core/function_base.pyi
+    - lib/python3.12/site-packages/numpy/_core/getlimits.py
+    - lib/python3.12/site-packages/numpy/_core/getlimits.pyi
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/__multiarray_api.c
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/__multiarray_api.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/__ufunc_api.c
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/__ufunc_api.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/_neighborhood_iterator_imp.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/_numpyconfig.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/_public_dtype_api_table.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/arrayobject.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/arrayscalars.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/dtype_api.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/halffloat.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/ndarrayobject.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/ndarraytypes.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/npy_2_compat.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/npy_2_complexcompat.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/npy_3kcompat.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/npy_common.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/npy_cpu.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/npy_endian.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/npy_math.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/npy_no_deprecated_api.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/npy_os.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/numpyconfig.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/random/LICENSE.txt
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/random/bitgen.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/random/distributions.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/random/libdivide.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/ufuncobject.h
+    - lib/python3.12/site-packages/numpy/_core/include/numpy/utils.h
+    - lib/python3.12/site-packages/numpy/_core/lib/libnpymath.a
+    - lib/python3.12/site-packages/numpy/_core/lib/pkgconfig/numpy.pc
+    - lib/python3.12/site-packages/numpy/_core/memmap.py
+    - lib/python3.12/site-packages/numpy/_core/memmap.pyi
+    - lib/python3.12/site-packages/numpy/_core/multiarray.py
+    - lib/python3.12/site-packages/numpy/_core/multiarray.pyi
+    - lib/python3.12/site-packages/numpy/_core/numeric.py
+    - lib/python3.12/site-packages/numpy/_core/numeric.pyi
+    - lib/python3.12/site-packages/numpy/_core/numerictypes.py
+    - lib/python3.12/site-packages/numpy/_core/numerictypes.pyi
+    - lib/python3.12/site-packages/numpy/_core/overrides.py
+    - lib/python3.12/site-packages/numpy/_core/overrides.pyi
+    - lib/python3.12/site-packages/numpy/_core/printoptions.py
+    - lib/python3.12/site-packages/numpy/_core/printoptions.pyi
+    - lib/python3.12/site-packages/numpy/_core/records.py
+    - lib/python3.12/site-packages/numpy/_core/records.pyi
+    - lib/python3.12/site-packages/numpy/_core/shape_base.py
+    - lib/python3.12/site-packages/numpy/_core/shape_base.pyi
+    - lib/python3.12/site-packages/numpy/_core/strings.py
+    - lib/python3.12/site-packages/numpy/_core/strings.pyi
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/_locales.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/_natype.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test__exceptions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_abc.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_api.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_argparse.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_array_api_info.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_array_coercion.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_array_interface.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_arraymethod.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_arrayobject.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_arrayprint.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_casting_floatingpoint_errors.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_casting_unittests.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_conversion_utils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_cpu_dispatcher.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_cpu_features.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_custom_dtypes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_cython.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_datetime.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_defchararray.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_deprecations.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_dlpack.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_dtype.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_einsum.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_errstate.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_extint128.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_finfo.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_function_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_getlimits.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_half.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_hashtable.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_indexerrors.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_indexing.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_item_selection.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_limited_api.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_longdouble.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_mem_overlap.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_mem_policy.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_memmap.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_multiarray.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_multiprocessing.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_multithreading.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_nditer.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_nep50_promotions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_numeric.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_numerictypes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_overrides.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_print.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_protocols.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_records.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_regression.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_scalar_ctors.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_scalar_methods.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_scalarbuffer.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_scalarinherit.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_scalarmath.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_scalarprint.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_shape_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_simd.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_simd_module.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_stringdtype.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_strings.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_ufunc.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_umath.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_umath_accuracy.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_umath_complex.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/__pycache__/test_unicode.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/_locales.py
+    - lib/python3.12/site-packages/numpy/_core/tests/_natype.py
+    - lib/python3.12/site-packages/numpy/_core/tests/data/astype_copy.pkl
+    - lib/python3.12/site-packages/numpy/_core/tests/data/generate_umath_validation_data.cpp
+    - lib/python3.12/site-packages/numpy/_core/tests/data/recarray_from_file.fits
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-README.txt
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-arccos.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-arccosh.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-arcsin.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-arcsinh.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-arctan.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-arctanh.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-cbrt.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-cos.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-cosh.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-exp.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-exp2.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-expm1.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-log.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-log10.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-log1p.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-log2.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-sin.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-sinh.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-tan.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/data/umath-validation-set-tanh.csv
+    - lib/python3.12/site-packages/numpy/_core/tests/examples/cython/__pycache__/setup.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/examples/cython/checks.pyx
+    - lib/python3.12/site-packages/numpy/_core/tests/examples/cython/meson.build
+    - lib/python3.12/site-packages/numpy/_core/tests/examples/cython/setup.py
+    - lib/python3.12/site-packages/numpy/_core/tests/examples/limited_api/__pycache__/setup.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_core/tests/examples/limited_api/meson.build
+    - lib/python3.12/site-packages/numpy/_core/tests/examples/limited_api/setup.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test__exceptions.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_abc.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_api.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_argparse.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_array_api_info.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_array_coercion.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_array_interface.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_arraymethod.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_arrayobject.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_arrayprint.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_casting_floatingpoint_errors.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_casting_unittests.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_conversion_utils.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_cpu_dispatcher.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_cpu_features.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_custom_dtypes.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_cython.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_datetime.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_defchararray.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_deprecations.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_dlpack.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_dtype.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_errstate.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_extint128.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_finfo.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_function_base.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_getlimits.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_half.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_hashtable.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_indexerrors.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_indexing.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_item_selection.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_limited_api.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_longdouble.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_mem_overlap.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_mem_policy.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_memmap.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_multiarray.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_multiprocessing.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_multithreading.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_nditer.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_nep50_promotions.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_numeric.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_numerictypes.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_overrides.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_print.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_protocols.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_records.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_regression.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_scalar_ctors.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_scalar_methods.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_scalarbuffer.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_scalarinherit.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_scalarmath.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_scalarprint.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_shape_base.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_simd.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_simd_module.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_stringdtype.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_strings.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_ufunc.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_umath.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_umath_accuracy.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_umath_complex.py
+    - lib/python3.12/site-packages/numpy/_core/tests/test_unicode.py
+    - lib/python3.12/site-packages/numpy/_core/umath.py
+    - lib/python3.12/site-packages/numpy/_core/umath.pyi
+    - lib/python3.12/site-packages/numpy/_distributor_init.py
+    - lib/python3.12/site-packages/numpy/_distributor_init.pyi
+    - lib/python3.12/site-packages/numpy/_expired_attrs_2_0.py
+    - lib/python3.12/site-packages/numpy/_expired_attrs_2_0.pyi
+    - lib/python3.12/site-packages/numpy/_globals.py
+    - lib/python3.12/site-packages/numpy/_globals.pyi
+    - lib/python3.12/site-packages/numpy/_pyinstaller/__init__.py
+    - lib/python3.12/site-packages/numpy/_pyinstaller/__init__.pyi
+    - lib/python3.12/site-packages/numpy/_pyinstaller/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_pyinstaller/__pycache__/hook-numpy.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_pyinstaller/hook-numpy.py
+    - lib/python3.12/site-packages/numpy/_pyinstaller/hook-numpy.pyi
+    - lib/python3.12/site-packages/numpy/_pyinstaller/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/_pyinstaller/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_pyinstaller/tests/__pycache__/pyinstaller-smoke.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_pyinstaller/tests/__pycache__/test_pyinstaller.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_pyinstaller/tests/pyinstaller-smoke.py
+    - lib/python3.12/site-packages/numpy/_pyinstaller/tests/test_pyinstaller.py
+    - lib/python3.12/site-packages/numpy/_pytesttester.py
+    - lib/python3.12/site-packages/numpy/_pytesttester.pyi
+    - lib/python3.12/site-packages/numpy/_typing/__init__.py
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_add_docstring.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_array_like.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_char_codes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_dtype_like.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_extended_precision.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_nbit.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_nbit_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_nested_sequence.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_scalars.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_shape.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/__pycache__/_ufunc.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_typing/_add_docstring.py
+    - lib/python3.12/site-packages/numpy/_typing/_array_like.py
+    - lib/python3.12/site-packages/numpy/_typing/_char_codes.py
+    - lib/python3.12/site-packages/numpy/_typing/_dtype_like.py
+    - lib/python3.12/site-packages/numpy/_typing/_extended_precision.py
+    - lib/python3.12/site-packages/numpy/_typing/_nbit.py
+    - lib/python3.12/site-packages/numpy/_typing/_nbit_base.py
+    - lib/python3.12/site-packages/numpy/_typing/_nbit_base.pyi
+    - lib/python3.12/site-packages/numpy/_typing/_nested_sequence.py
+    - lib/python3.12/site-packages/numpy/_typing/_scalars.py
+    - lib/python3.12/site-packages/numpy/_typing/_shape.py
+    - lib/python3.12/site-packages/numpy/_typing/_ufunc.py
+    - lib/python3.12/site-packages/numpy/_typing/_ufunc.pyi
+    - lib/python3.12/site-packages/numpy/_utils/__init__.py
+    - lib/python3.12/site-packages/numpy/_utils/__init__.pyi
+    - lib/python3.12/site-packages/numpy/_utils/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_utils/__pycache__/_inspect.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_utils/__pycache__/_pep440.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/_utils/_inspect.py
+    - lib/python3.12/site-packages/numpy/_utils/_inspect.pyi
+    - lib/python3.12/site-packages/numpy/_utils/_pep440.py
+    - lib/python3.12/site-packages/numpy/_utils/_pep440.pyi
+    - lib/python3.12/site-packages/numpy/char/__init__.py
+    - lib/python3.12/site-packages/numpy/char/__init__.pyi
+    - lib/python3.12/site-packages/numpy/char/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/conftest.py
+    - lib/python3.12/site-packages/numpy/core/__init__.py
+    - lib/python3.12/site-packages/numpy/core/__init__.pyi
+    - lib/python3.12/site-packages/numpy/core/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/_dtype.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/_dtype_ctypes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/_internal.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/_multiarray_umath.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/_utils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/arrayprint.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/defchararray.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/einsumfunc.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/fromnumeric.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/function_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/getlimits.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/multiarray.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/numeric.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/numerictypes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/overrides.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/records.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/shape_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/__pycache__/umath.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/core/_dtype.py
+    - lib/python3.12/site-packages/numpy/core/_dtype.pyi
+    - lib/python3.12/site-packages/numpy/core/_dtype_ctypes.py
+    - lib/python3.12/site-packages/numpy/core/_dtype_ctypes.pyi
+    - lib/python3.12/site-packages/numpy/core/_internal.py
+    - lib/python3.12/site-packages/numpy/core/_multiarray_umath.py
+    - lib/python3.12/site-packages/numpy/core/_utils.py
+    - lib/python3.12/site-packages/numpy/core/arrayprint.py
+    - lib/python3.12/site-packages/numpy/core/defchararray.py
+    - lib/python3.12/site-packages/numpy/core/einsumfunc.py
+    - lib/python3.12/site-packages/numpy/core/fromnumeric.py
+    - lib/python3.12/site-packages/numpy/core/function_base.py
+    - lib/python3.12/site-packages/numpy/core/getlimits.py
+    - lib/python3.12/site-packages/numpy/core/multiarray.py
+    - lib/python3.12/site-packages/numpy/core/numeric.py
+    - lib/python3.12/site-packages/numpy/core/numerictypes.py
+    - lib/python3.12/site-packages/numpy/core/overrides.py
+    - lib/python3.12/site-packages/numpy/core/overrides.pyi
+    - lib/python3.12/site-packages/numpy/core/records.py
+    - lib/python3.12/site-packages/numpy/core/shape_base.py
+    - lib/python3.12/site-packages/numpy/core/umath.py
+    - lib/python3.12/site-packages/numpy/ctypeslib/__init__.py
+    - lib/python3.12/site-packages/numpy/ctypeslib/__init__.pyi
+    - lib/python3.12/site-packages/numpy/ctypeslib/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ctypeslib/__pycache__/_ctypeslib.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ctypeslib/_ctypeslib.py
+    - lib/python3.12/site-packages/numpy/ctypeslib/_ctypeslib.pyi
+    - lib/python3.12/site-packages/numpy/doc/__pycache__/ufuncs.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/doc/ufuncs.py
+    - lib/python3.12/site-packages/numpy/dtypes.py
+    - lib/python3.12/site-packages/numpy/dtypes.pyi
+    - lib/python3.12/site-packages/numpy/exceptions.py
+    - lib/python3.12/site-packages/numpy/exceptions.pyi
+    - lib/python3.12/site-packages/numpy/f2py/__init__.py
+    - lib/python3.12/site-packages/numpy/f2py/__init__.pyi
+    - lib/python3.12/site-packages/numpy/f2py/__main__.py
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/__main__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/__version__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/_isocbind.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/_src_pyf.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/auxfuncs.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/capi_maps.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/cb_rules.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/cfuncs.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/common_rules.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/crackfortran.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/diagnose.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/f2py2e.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/f90mod_rules.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/func2subr.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/rules.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/symbolic.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__pycache__/use_rules.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/__version__.py
+    - lib/python3.12/site-packages/numpy/f2py/__version__.pyi
+    - lib/python3.12/site-packages/numpy/f2py/_backends/__init__.py
+    - lib/python3.12/site-packages/numpy/f2py/_backends/__init__.pyi
+    - lib/python3.12/site-packages/numpy/f2py/_backends/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/_backends/__pycache__/_backend.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/_backends/__pycache__/_meson.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/_backends/_backend.py
+    - lib/python3.12/site-packages/numpy/f2py/_backends/_backend.pyi
+    - lib/python3.12/site-packages/numpy/f2py/_backends/_meson.py
+    - lib/python3.12/site-packages/numpy/f2py/_backends/_meson.pyi
+    - lib/python3.12/site-packages/numpy/f2py/_backends/meson.build.template
+    - lib/python3.12/site-packages/numpy/f2py/_isocbind.py
+    - lib/python3.12/site-packages/numpy/f2py/_isocbind.pyi
+    - lib/python3.12/site-packages/numpy/f2py/_src_pyf.py
+    - lib/python3.12/site-packages/numpy/f2py/_src_pyf.pyi
+    - lib/python3.12/site-packages/numpy/f2py/auxfuncs.py
+    - lib/python3.12/site-packages/numpy/f2py/auxfuncs.pyi
+    - lib/python3.12/site-packages/numpy/f2py/capi_maps.py
+    - lib/python3.12/site-packages/numpy/f2py/capi_maps.pyi
+    - lib/python3.12/site-packages/numpy/f2py/cb_rules.py
+    - lib/python3.12/site-packages/numpy/f2py/cb_rules.pyi
+    - lib/python3.12/site-packages/numpy/f2py/cfuncs.py
+    - lib/python3.12/site-packages/numpy/f2py/cfuncs.pyi
+    - lib/python3.12/site-packages/numpy/f2py/common_rules.py
+    - lib/python3.12/site-packages/numpy/f2py/common_rules.pyi
+    - lib/python3.12/site-packages/numpy/f2py/crackfortran.py
+    - lib/python3.12/site-packages/numpy/f2py/crackfortran.pyi
+    - lib/python3.12/site-packages/numpy/f2py/diagnose.py
+    - lib/python3.12/site-packages/numpy/f2py/diagnose.pyi
+    - lib/python3.12/site-packages/numpy/f2py/f2py2e.py
+    - lib/python3.12/site-packages/numpy/f2py/f2py2e.pyi
+    - lib/python3.12/site-packages/numpy/f2py/f90mod_rules.py
+    - lib/python3.12/site-packages/numpy/f2py/f90mod_rules.pyi
+    - lib/python3.12/site-packages/numpy/f2py/func2subr.py
+    - lib/python3.12/site-packages/numpy/f2py/func2subr.pyi
+    - lib/python3.12/site-packages/numpy/f2py/rules.py
+    - lib/python3.12/site-packages/numpy/f2py/rules.pyi
+    - lib/python3.12/site-packages/numpy/f2py/setup.cfg
+    - lib/python3.12/site-packages/numpy/f2py/src/fortranobject.c
+    - lib/python3.12/site-packages/numpy/f2py/src/fortranobject.h
+    - lib/python3.12/site-packages/numpy/f2py/symbolic.py
+    - lib/python3.12/site-packages/numpy/f2py/symbolic.pyi
+    - lib/python3.12/site-packages/numpy/f2py/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_abstract_interface.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_array_from_pyobj.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_assumed_shape.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_block_docstring.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_callback.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_character.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_common.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_crackfortran.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_data.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_docs.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_f2cmap.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_f2py2e.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_isoc.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_kind.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_mixed.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_modules.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_parameter.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_pyf_src.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_quoted_character.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_regression.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_return_character.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_return_complex.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_return_integer.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_return_logical.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_return_real.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_routines.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_semicolon_split.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_size.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_string.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_symbolic.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/test_value_attrspec.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/__pycache__/util.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/abstract_interface/foo.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/abstract_interface/gh18403_mod.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/array_from_pyobj/wrapmodule.c
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/assumed_shape/.f2py_f2cmap
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/assumed_shape/foo_free.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/assumed_shape/foo_mod.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/assumed_shape/foo_use.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/assumed_shape/precision.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/block_docstring/foo.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/callback/foo.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/callback/gh17797.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/callback/gh18335.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/callback/gh25211.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/callback/gh25211.pyf
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/callback/gh26681.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/cli/gh_22819.pyf
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/cli/hi77.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/cli/hiworld.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/common/block.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/common/gh19161.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/accesstype.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/common_with_division.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/data_common.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/data_multiplier.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/data_stmts.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/data_with_comments.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/foo_deps.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/gh15035.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/gh17859.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/gh22648.pyf
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/gh23533.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/gh23598.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/gh23598Warn.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/gh23879.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/gh27697.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/gh2848.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/operators.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/privatemod.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/publicmod.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/pubprivmod.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/crackfortran/unicode_comment.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/f2cmap/.f2py_f2cmap
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/f2cmap/isoFortranEnvMap.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/isocintrin/isoCtests.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/kind/foo.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/mixed/foo.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/mixed/foo_fixed.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/mixed/foo_free.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/modules/gh25337/data.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/modules/gh25337/use_data.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/modules/gh26920/two_mods_with_no_public_entities.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/modules/gh26920/two_mods_with_one_public_routine.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/modules/module_data_docstring.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/modules/use_modules.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/negative_bounds/issue_20853.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/parameter/constant_array.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/parameter/constant_both.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/parameter/constant_compound.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/parameter/constant_integer.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/parameter/constant_non_compound.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/parameter/constant_real.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/quoted_character/foo.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/AB.inc
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/assignOnlyModule.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/datonly.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/f77comments.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/f77fixedform.f95
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/f90continuation.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/incfile.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/inout.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/lower_f2py_fortran.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/regression/mod_derived_types.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_character/foo77.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_character/foo90.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_complex/foo77.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_complex/foo90.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_integer/foo77.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_integer/foo90.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_logical/foo77.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_logical/foo90.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_real/foo77.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/return_real/foo90.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/routines/funcfortranname.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/routines/funcfortranname.pyf
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/routines/subrout.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/routines/subrout.pyf
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/size/foo.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/string/char.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/string/fixed_string.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/string/gh24008.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/string/gh24662.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/string/gh25286.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/string/gh25286.pyf
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/string/gh25286_bc.pyf
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/string/scalar_string.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/string/string.f
+    - lib/python3.12/site-packages/numpy/f2py/tests/src/value_attrspec/gh21665.f90
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_abstract_interface.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_array_from_pyobj.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_assumed_shape.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_block_docstring.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_callback.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_character.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_common.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_crackfortran.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_data.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_docs.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_f2cmap.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_f2py2e.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_isoc.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_kind.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_mixed.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_modules.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_parameter.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_pyf_src.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_quoted_character.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_regression.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_return_character.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_return_complex.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_return_integer.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_return_logical.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_return_real.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_routines.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_semicolon_split.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_size.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_string.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_symbolic.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/test_value_attrspec.py
+    - lib/python3.12/site-packages/numpy/f2py/tests/util.py
+    - lib/python3.12/site-packages/numpy/f2py/use_rules.py
+    - lib/python3.12/site-packages/numpy/f2py/use_rules.pyi
+    - lib/python3.12/site-packages/numpy/fft/__init__.py
+    - lib/python3.12/site-packages/numpy/fft/__init__.pyi
+    - lib/python3.12/site-packages/numpy/fft/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/fft/__pycache__/_helper.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/fft/__pycache__/_pocketfft.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/fft/_helper.py
+    - lib/python3.12/site-packages/numpy/fft/_helper.pyi
+    - lib/python3.12/site-packages/numpy/fft/_pocketfft.py
+    - lib/python3.12/site-packages/numpy/fft/_pocketfft.pyi
+    - lib/python3.12/site-packages/numpy/fft/_pocketfft_umath.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/fft/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/fft/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/fft/tests/__pycache__/test_helper.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/fft/tests/__pycache__/test_pocketfft.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/fft/tests/test_helper.py
+    - lib/python3.12/site-packages/numpy/fft/tests/test_pocketfft.py
+    - lib/python3.12/site-packages/numpy/lib/__init__.py
+    - lib/python3.12/site-packages/numpy/lib/__init__.pyi
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_array_utils_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_arraypad_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_arraysetops_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_arrayterator_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_datasource.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_format_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_function_base_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_histograms_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_index_tricks_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_iotools.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_nanfunctions_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_npyio_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_polynomial_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_scimath_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_shape_base_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_stride_tricks_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_twodim_base_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_type_check_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_ufunclike_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_user_array_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_utils_impl.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/_version.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/array_utils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/format.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/introspect.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/mixins.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/npyio.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/recfunctions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/scimath.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/stride_tricks.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/__pycache__/user_array.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/_array_utils_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_array_utils_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_arraypad_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_arraypad_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_arraysetops_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_arraysetops_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_arrayterator_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_arrayterator_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_datasource.py
+    - lib/python3.12/site-packages/numpy/lib/_datasource.pyi
+    - lib/python3.12/site-packages/numpy/lib/_format_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_format_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_function_base_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_function_base_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_histograms_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_histograms_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_index_tricks_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_index_tricks_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_iotools.py
+    - lib/python3.12/site-packages/numpy/lib/_iotools.pyi
+    - lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_npyio_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_npyio_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_polynomial_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_polynomial_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_scimath_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_scimath_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_shape_base_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_shape_base_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_stride_tricks_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_stride_tricks_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_twodim_base_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_twodim_base_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_type_check_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_type_check_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_ufunclike_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_ufunclike_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_user_array_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_user_array_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_utils_impl.py
+    - lib/python3.12/site-packages/numpy/lib/_utils_impl.pyi
+    - lib/python3.12/site-packages/numpy/lib/_version.py
+    - lib/python3.12/site-packages/numpy/lib/_version.pyi
+    - lib/python3.12/site-packages/numpy/lib/array_utils.py
+    - lib/python3.12/site-packages/numpy/lib/array_utils.pyi
+    - lib/python3.12/site-packages/numpy/lib/format.py
+    - lib/python3.12/site-packages/numpy/lib/format.pyi
+    - lib/python3.12/site-packages/numpy/lib/introspect.py
+    - lib/python3.12/site-packages/numpy/lib/introspect.pyi
+    - lib/python3.12/site-packages/numpy/lib/mixins.py
+    - lib/python3.12/site-packages/numpy/lib/mixins.pyi
+    - lib/python3.12/site-packages/numpy/lib/npyio.py
+    - lib/python3.12/site-packages/numpy/lib/npyio.pyi
+    - lib/python3.12/site-packages/numpy/lib/recfunctions.py
+    - lib/python3.12/site-packages/numpy/lib/recfunctions.pyi
+    - lib/python3.12/site-packages/numpy/lib/scimath.py
+    - lib/python3.12/site-packages/numpy/lib/scimath.pyi
+    - lib/python3.12/site-packages/numpy/lib/stride_tricks.py
+    - lib/python3.12/site-packages/numpy/lib/stride_tricks.pyi
+    - lib/python3.12/site-packages/numpy/lib/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test__datasource.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test__iotools.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test__version.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_array_utils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_arraypad.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_arraysetops.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_arrayterator.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_format.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_function_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_histograms.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_index_tricks.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_io.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_loadtxt.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_mixins.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_nanfunctions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_packbits.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_polynomial.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_recfunctions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_regression.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_shape_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_stride_tricks.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_twodim_base.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_type_check.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_ufunclike.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/__pycache__/test_utils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/lib/tests/data/py2-np0-objarr.npy
+    - lib/python3.12/site-packages/numpy/lib/tests/data/py2-objarr.npy
+    - lib/python3.12/site-packages/numpy/lib/tests/data/py2-objarr.npz
+    - lib/python3.12/site-packages/numpy/lib/tests/data/py3-objarr.npy
+    - lib/python3.12/site-packages/numpy/lib/tests/data/py3-objarr.npz
+    - lib/python3.12/site-packages/numpy/lib/tests/data/python3.npy
+    - lib/python3.12/site-packages/numpy/lib/tests/data/win64python2.npy
+    - lib/python3.12/site-packages/numpy/lib/tests/test__datasource.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test__iotools.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test__version.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_array_utils.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_arraypad.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_arraysetops.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_arrayterator.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_format.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_function_base.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_histograms.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_index_tricks.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_io.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_loadtxt.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_mixins.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_nanfunctions.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_packbits.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_polynomial.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_recfunctions.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_regression.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_shape_base.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_stride_tricks.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_twodim_base.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_type_check.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_ufunclike.py
+    - lib/python3.12/site-packages/numpy/lib/tests/test_utils.py
+    - lib/python3.12/site-packages/numpy/lib/user_array.py
+    - lib/python3.12/site-packages/numpy/lib/user_array.pyi
+    - lib/python3.12/site-packages/numpy/linalg/__init__.py
+    - lib/python3.12/site-packages/numpy/linalg/__init__.pyi
+    - lib/python3.12/site-packages/numpy/linalg/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/linalg/__pycache__/_linalg.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/linalg/_linalg.py
+    - lib/python3.12/site-packages/numpy/linalg/_linalg.pyi
+    - lib/python3.12/site-packages/numpy/linalg/_umath_linalg.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/linalg/_umath_linalg.pyi
+    - lib/python3.12/site-packages/numpy/linalg/lapack_lite.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/linalg/lapack_lite.pyi
+    - lib/python3.12/site-packages/numpy/linalg/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/linalg/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/linalg/tests/__pycache__/test_deprecations.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/linalg/tests/__pycache__/test_linalg.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/linalg/tests/__pycache__/test_regression.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/linalg/tests/test_deprecations.py
+    - lib/python3.12/site-packages/numpy/linalg/tests/test_linalg.py
+    - lib/python3.12/site-packages/numpy/linalg/tests/test_regression.py
+    - lib/python3.12/site-packages/numpy/ma/API_CHANGES.txt
+    - lib/python3.12/site-packages/numpy/ma/LICENSE
+    - lib/python3.12/site-packages/numpy/ma/README.rst
+    - lib/python3.12/site-packages/numpy/ma/__init__.py
+    - lib/python3.12/site-packages/numpy/ma/__init__.pyi
+    - lib/python3.12/site-packages/numpy/ma/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/__pycache__/core.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/__pycache__/extras.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/__pycache__/mrecords.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/__pycache__/testutils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/core.py
+    - lib/python3.12/site-packages/numpy/ma/core.pyi
+    - lib/python3.12/site-packages/numpy/ma/extras.py
+    - lib/python3.12/site-packages/numpy/ma/extras.pyi
+    - lib/python3.12/site-packages/numpy/ma/mrecords.py
+    - lib/python3.12/site-packages/numpy/ma/mrecords.pyi
+    - lib/python3.12/site-packages/numpy/ma/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/ma/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/tests/__pycache__/test_arrayobject.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/tests/__pycache__/test_core.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/tests/__pycache__/test_deprecations.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/tests/__pycache__/test_extras.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/tests/__pycache__/test_mrecords.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/tests/__pycache__/test_old_ma.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/tests/__pycache__/test_regression.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/tests/__pycache__/test_subclassing.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/ma/tests/test_arrayobject.py
+    - lib/python3.12/site-packages/numpy/ma/tests/test_core.py
+    - lib/python3.12/site-packages/numpy/ma/tests/test_deprecations.py
+    - lib/python3.12/site-packages/numpy/ma/tests/test_extras.py
+    - lib/python3.12/site-packages/numpy/ma/tests/test_mrecords.py
+    - lib/python3.12/site-packages/numpy/ma/tests/test_old_ma.py
+    - lib/python3.12/site-packages/numpy/ma/tests/test_regression.py
+    - lib/python3.12/site-packages/numpy/ma/tests/test_subclassing.py
+    - lib/python3.12/site-packages/numpy/ma/testutils.py
+    - lib/python3.12/site-packages/numpy/ma/testutils.pyi
+    - lib/python3.12/site-packages/numpy/matlib.py
+    - lib/python3.12/site-packages/numpy/matlib.pyi
+    - lib/python3.12/site-packages/numpy/matrixlib/__init__.py
+    - lib/python3.12/site-packages/numpy/matrixlib/__init__.pyi
+    - lib/python3.12/site-packages/numpy/matrixlib/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/__pycache__/defmatrix.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/defmatrix.py
+    - lib/python3.12/site-packages/numpy/matrixlib/defmatrix.pyi
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/__pycache__/test_defmatrix.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/__pycache__/test_interaction.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/__pycache__/test_masked_matrix.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/__pycache__/test_matrix_linalg.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/__pycache__/test_multiarray.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/__pycache__/test_numeric.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/__pycache__/test_regression.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/test_defmatrix.py
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/test_interaction.py
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/test_masked_matrix.py
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/test_matrix_linalg.py
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/test_multiarray.py
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/test_numeric.py
+    - lib/python3.12/site-packages/numpy/matrixlib/tests/test_regression.py
+    - lib/python3.12/site-packages/numpy/polynomial/__init__.py
+    - lib/python3.12/site-packages/numpy/polynomial/__init__.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/__pycache__/_polybase.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/__pycache__/chebyshev.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/__pycache__/hermite.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/__pycache__/hermite_e.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/__pycache__/laguerre.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/__pycache__/legendre.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/__pycache__/polynomial.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/__pycache__/polyutils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/_polybase.py
+    - lib/python3.12/site-packages/numpy/polynomial/_polybase.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/_polytypes.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/chebyshev.py
+    - lib/python3.12/site-packages/numpy/polynomial/chebyshev.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/hermite.py
+    - lib/python3.12/site-packages/numpy/polynomial/hermite.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/hermite_e.py
+    - lib/python3.12/site-packages/numpy/polynomial/hermite_e.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/laguerre.py
+    - lib/python3.12/site-packages/numpy/polynomial/laguerre.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/legendre.py
+    - lib/python3.12/site-packages/numpy/polynomial/legendre.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/polynomial.py
+    - lib/python3.12/site-packages/numpy/polynomial/polynomial.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/polyutils.py
+    - lib/python3.12/site-packages/numpy/polynomial/polyutils.pyi
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_chebyshev.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_classes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_hermite.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_hermite_e.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_laguerre.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_legendre.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_polynomial.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_polyutils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_printing.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/__pycache__/test_symbol.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_chebyshev.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_classes.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_hermite.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_hermite_e.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_laguerre.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_legendre.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_polynomial.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_polyutils.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_printing.py
+    - lib/python3.12/site-packages/numpy/polynomial/tests/test_symbol.py
+    - lib/python3.12/site-packages/numpy/py.typed
+    - lib/python3.12/site-packages/numpy/random/LICENSE.md
+    - lib/python3.12/site-packages/numpy/random/__init__.pxd
+    - lib/python3.12/site-packages/numpy/random/__init__.py
+    - lib/python3.12/site-packages/numpy/random/__init__.pyi
+    - lib/python3.12/site-packages/numpy/random/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/__pycache__/_pickle.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/_bounded_integers.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/random/_bounded_integers.pxd
+    - lib/python3.12/site-packages/numpy/random/_bounded_integers.pyi
+    - lib/python3.12/site-packages/numpy/random/_common.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/random/_common.pxd
+    - lib/python3.12/site-packages/numpy/random/_common.pyi
+    - lib/python3.12/site-packages/numpy/random/_examples/cffi/__pycache__/extending.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/_examples/cffi/__pycache__/parse.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/_examples/cffi/extending.py
+    - lib/python3.12/site-packages/numpy/random/_examples/cffi/parse.py
+    - lib/python3.12/site-packages/numpy/random/_examples/cython/extending.pyx
+    - lib/python3.12/site-packages/numpy/random/_examples/cython/extending_distributions.pyx
+    - lib/python3.12/site-packages/numpy/random/_examples/cython/meson.build
+    - lib/python3.12/site-packages/numpy/random/_examples/numba/__pycache__/extending.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/_examples/numba/__pycache__/extending_distributions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/_examples/numba/extending.py
+    - lib/python3.12/site-packages/numpy/random/_examples/numba/extending_distributions.py
+    - lib/python3.12/site-packages/numpy/random/_generator.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/random/_generator.pyi
+    - lib/python3.12/site-packages/numpy/random/_mt19937.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/random/_mt19937.pyi
+    - lib/python3.12/site-packages/numpy/random/_pcg64.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/random/_pcg64.pyi
+    - lib/python3.12/site-packages/numpy/random/_philox.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/random/_philox.pyi
+    - lib/python3.12/site-packages/numpy/random/_pickle.py
+    - lib/python3.12/site-packages/numpy/random/_pickle.pyi
+    - lib/python3.12/site-packages/numpy/random/_sfc64.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/random/_sfc64.pyi
+    - lib/python3.12/site-packages/numpy/random/bit_generator.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/random/bit_generator.pxd
+    - lib/python3.12/site-packages/numpy/random/bit_generator.pyi
+    - lib/python3.12/site-packages/numpy/random/c_distributions.pxd
+    - lib/python3.12/site-packages/numpy/random/lib/libnpyrandom.a
+    - lib/python3.12/site-packages/numpy/random/mtrand.cpython-312-x86_64-linux-gnu.so
+    - lib/python3.12/site-packages/numpy/random/mtrand.pyi
+    - lib/python3.12/site-packages/numpy/random/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_direct.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_extending.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_generator_mt19937.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_generator_mt19937_regressions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_random.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_randomstate.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_randomstate_regression.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_regression.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_seed_sequence.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/__pycache__/test_smoke.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/data/__init__.py
+    - lib/python3.12/site-packages/numpy/random/tests/data/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/random/tests/data/generator_pcg64_np121.pkl.gz
+    - lib/python3.12/site-packages/numpy/random/tests/data/generator_pcg64_np126.pkl.gz
+    - lib/python3.12/site-packages/numpy/random/tests/data/mt19937-testset-1.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/mt19937-testset-2.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/pcg64-testset-1.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/pcg64-testset-2.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/pcg64dxsm-testset-1.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/pcg64dxsm-testset-2.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/philox-testset-1.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/philox-testset-2.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/sfc64-testset-1.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/sfc64-testset-2.csv
+    - lib/python3.12/site-packages/numpy/random/tests/data/sfc64_np126.pkl.gz
+    - lib/python3.12/site-packages/numpy/random/tests/test_direct.py
+    - lib/python3.12/site-packages/numpy/random/tests/test_extending.py
+    - lib/python3.12/site-packages/numpy/random/tests/test_generator_mt19937.py
+    - lib/python3.12/site-packages/numpy/random/tests/test_generator_mt19937_regressions.py
+    - lib/python3.12/site-packages/numpy/random/tests/test_random.py
+    - lib/python3.12/site-packages/numpy/random/tests/test_randomstate.py
+    - lib/python3.12/site-packages/numpy/random/tests/test_randomstate_regression.py
+    - lib/python3.12/site-packages/numpy/random/tests/test_regression.py
+    - lib/python3.12/site-packages/numpy/random/tests/test_seed_sequence.py
+    - lib/python3.12/site-packages/numpy/random/tests/test_smoke.py
+    - lib/python3.12/site-packages/numpy/rec/__init__.py
+    - lib/python3.12/site-packages/numpy/rec/__init__.pyi
+    - lib/python3.12/site-packages/numpy/rec/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/strings/__init__.py
+    - lib/python3.12/site-packages/numpy/strings/__init__.pyi
+    - lib/python3.12/site-packages/numpy/strings/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/testing/__init__.py
+    - lib/python3.12/site-packages/numpy/testing/__init__.pyi
+    - lib/python3.12/site-packages/numpy/testing/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/testing/__pycache__/overrides.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/testing/__pycache__/print_coercion_tables.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/testing/_private/__init__.py
+    - lib/python3.12/site-packages/numpy/testing/_private/__init__.pyi
+    - lib/python3.12/site-packages/numpy/testing/_private/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/testing/_private/__pycache__/extbuild.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/testing/_private/__pycache__/utils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/testing/_private/extbuild.py
+    - lib/python3.12/site-packages/numpy/testing/_private/extbuild.pyi
+    - lib/python3.12/site-packages/numpy/testing/_private/utils.py
+    - lib/python3.12/site-packages/numpy/testing/_private/utils.pyi
+    - lib/python3.12/site-packages/numpy/testing/overrides.py
+    - lib/python3.12/site-packages/numpy/testing/overrides.pyi
+    - lib/python3.12/site-packages/numpy/testing/print_coercion_tables.py
+    - lib/python3.12/site-packages/numpy/testing/print_coercion_tables.pyi
+    - lib/python3.12/site-packages/numpy/testing/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/testing/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/testing/tests/__pycache__/test_utils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/testing/tests/test_utils.py
+    - lib/python3.12/site-packages/numpy/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test__all__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_configtool.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_ctypeslib.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_lazyloading.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_matlib.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_numpy_config.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_numpy_version.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_public_api.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_reloading.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_scripts.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/__pycache__/test_warnings.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/tests/test__all__.py
+    - lib/python3.12/site-packages/numpy/tests/test_configtool.py
+    - lib/python3.12/site-packages/numpy/tests/test_ctypeslib.py
+    - lib/python3.12/site-packages/numpy/tests/test_lazyloading.py
+    - lib/python3.12/site-packages/numpy/tests/test_matlib.py
+    - lib/python3.12/site-packages/numpy/tests/test_numpy_config.py
+    - lib/python3.12/site-packages/numpy/tests/test_numpy_version.py
+    - lib/python3.12/site-packages/numpy/tests/test_public_api.py
+    - lib/python3.12/site-packages/numpy/tests/test_reloading.py
+    - lib/python3.12/site-packages/numpy/tests/test_scripts.py
+    - lib/python3.12/site-packages/numpy/tests/test_warnings.py
+    - lib/python3.12/site-packages/numpy/typing/__init__.py
+    - lib/python3.12/site-packages/numpy/typing/__init__.pyi
+    - lib/python3.12/site-packages/numpy/typing/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/__pycache__/mypy_plugin.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/mypy_plugin.py
+    - lib/python3.12/site-packages/numpy/typing/tests/__init__.py
+    - lib/python3.12/site-packages/numpy/typing/tests/__pycache__/__init__.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/__pycache__/test_isfile.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/__pycache__/test_runtime.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/__pycache__/test_typing.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/arithmetic.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/array_constructors.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/array_like.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/array_pad.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/arrayprint.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/arrayterator.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/bitwise_ops.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/char.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/chararray.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/comparisons.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/constants.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/datasource.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/dtype.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/einsumfunc.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/flatiter.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/fromnumeric.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/histograms.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/index_tricks.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/lib_function_base.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/lib_polynomial.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/lib_utils.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/lib_version.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/linalg.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/ma.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/memmap.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/modules.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/multiarray.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/ndarray.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/ndarray_misc.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/nditer.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/nested_sequence.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/npyio.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/numerictypes.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/random.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/rec.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/scalars.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/shape.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/shape_base.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/stride_tricks.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/strings.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/testing.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/twodim_base.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/type_check.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/ufunc_config.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/ufunclike.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/ufuncs.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/fail/warnings_and_errors.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/misc/extended_precision.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/mypy.ini
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/arithmetic.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/array_constructors.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/array_like.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/arrayprint.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/arrayterator.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/bitwise_ops.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/comparisons.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/dtype.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/einsumfunc.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/flatiter.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/fromnumeric.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/index_tricks.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/lib_user_array.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/lib_utils.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/lib_version.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/literal.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/ma.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/mod.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/modules.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/multiarray.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/ndarray_conversion.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/ndarray_misc.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/ndarray_shape_manipulation.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/nditer.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/numeric.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/numerictypes.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/random.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/recfunctions.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/scalars.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/shape.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/simple.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/ufunc_config.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/ufunclike.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/ufuncs.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/__pycache__/warnings_and_errors.cpython-312.pyc
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/arithmetic.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/array_constructors.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/array_like.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/arrayprint.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/arrayterator.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/bitwise_ops.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/comparisons.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/dtype.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/einsumfunc.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/flatiter.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/fromnumeric.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/index_tricks.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/lib_user_array.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/lib_utils.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/lib_version.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/literal.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/ma.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/mod.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/modules.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/multiarray.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/ndarray_conversion.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/ndarray_misc.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/ndarray_shape_manipulation.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/nditer.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/numeric.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/numerictypes.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/random.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/recfunctions.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/scalars.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/shape.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/simple.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/ufunc_config.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/ufunclike.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/ufuncs.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/pass/warnings_and_errors.py
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/arithmetic.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/array_api_info.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/array_constructors.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/arraypad.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/arrayprint.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/arraysetops.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/arrayterator.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/bitwise_ops.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/char.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/chararray.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/comparisons.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/constants.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/ctypeslib.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/datasource.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/dtype.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/einsumfunc.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/emath.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/fft.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/flatiter.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/fromnumeric.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/getlimits.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/histograms.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/index_tricks.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/lib_function_base.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/lib_polynomial.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/lib_utils.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/lib_version.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/linalg.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/ma.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/matrix.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/memmap.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/mod.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/modules.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/multiarray.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/nbit_base_example.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/ndarray_assignability.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/ndarray_conversion.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/ndarray_misc.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/ndarray_shape_manipulation.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/nditer.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/nested_sequence.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/npyio.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/numeric.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/numerictypes.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/polynomial_polybase.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/polynomial_polyutils.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/polynomial_series.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/random.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/rec.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/scalars.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/shape.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/shape_base.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/stride_tricks.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/strings.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/testing.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/twodim_base.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/type_check.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/ufunc_config.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/ufunclike.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/ufuncs.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/data/reveal/warnings_and_errors.pyi
+    - lib/python3.12/site-packages/numpy/typing/tests/test_isfile.py
+    - lib/python3.12/site-packages/numpy/typing/tests/test_runtime.py
+    - lib/python3.12/site-packages/numpy/typing/tests/test_typing.py
+    - lib/python3.12/site-packages/numpy/version.py
+    - lib/python3.12/site-packages/numpy/version.pyi
+Linking libva-2.24.1-he1eb515_0
+Linking cairo-1.18.4-h3394656_0
+Linking librbio-4.3.4-h32481e8_7100102
+Linking libldl-3.3.2-h32481e8_7100102
+Linking libcxsparse-4.4.1-h32481e8_7100102
+Linking libcolamd-3.3.4-h32481e8_7100102
+Linking libccolamd-3.3.4-h32481e8_7100102
+Linking libcamd-3.3.3-h32481e8_7100102
+Linking libbtf-2.3.2-h32481e8_7100102
+Linking libamd-3.3.3-haaf9dc3_7100102
+Linking intel-media-driver-25.3.4-hecca717_0
+Linking harfbuzz-12.2.0-h15599e2_0
+Linking libspex-3.2.3-had10066_7100102
+Linking libcholmod-5.3.1-h59ddab4_7100102
+Linking libvpl-2.15.0-h54a6638_1
+Linking pango-1.56.4-hadf4263_0
+Linking libass-0.17.4-h96ad9f0_0
+Linking libumfpack-6.3.5-heb53515_7100102
+Linking libspqr-4.3.4-h852d39f_7100102
+Linking libklu-2.3.5-hf24d653_7100102
+Linking librsvg-2.60.2-h61e6d4b_0
+
+Linking libparu-1.0.0-h17147ab_7100102
+Linking ffmpeg-8.0.1-gpl_hf567e27_908
+Linking suitesparse-7.10.1-ha0f6916_7100102
+Linking libopencv-4.12.0-headless_py311ha740019_12
+
+Transaction finished
+
