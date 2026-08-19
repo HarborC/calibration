@@ -1,87 +1,0 @@
-{"phase": "nn_detect", "done": 1, "total": 20}
-{"phase": "nn_detect", "done": 20, "total": 20}
-importing libraries
-Initializing cam0:
-	Camera model:	  omni-none
-	Dataset:          /data/cjg/projects/SLAM/calibration/examples/test/stereo_10frames_ros1/kalibr/calibration.bag
-	Topic:            /camera_0/image_compressed
-	Number of images: 10
-	Projection initialized to: [  1.72529861 726.55819648 727.63420185 638.89230007 353.72945047]
-	Distortion initialized to: []
-Initializing cam1:
-	Camera model:	  omni-none
-	Dataset:          /data/cjg/projects/SLAM/calibration/examples/test/stereo_10frames_ros1/kalibr/calibration.bag
-	Topic:            /camera_1/image_compressed
-	Number of images: 10
-	Projection initialized to: [  1.75276644 735.33132935 735.60092727 641.05932903 354.35830271]
-	Distortion initialized to: []
-initializing initial guesses
-	 initializing camera pair (0,1)...  
-initialized baseline between cam0 and cam1 to:
-[[-0.00186425 -0.00316766 -0.99999325 -0.01551328]
- [-0.0024258   0.99999206 -0.00316313  0.00032076]
- [ 0.99999532  0.00241988 -0.00187192 -0.01600296]
- [ 0.          0.          0.          1.        ]]
-initialized cam0 to:
-	 projection cam0: [  1.73422345 729.699293   730.51483959 640.40708809 353.82310963]
-	 distortion cam0: []
-initialized cam1 to:
-	 projection cam1: [  1.76831744 742.42448271 742.93125618 640.59457213 354.76774526]
-	 distortion cam1: []
-initializing calibrator
-starting calibration...
-  Progress 1 / 10 	 Time remaining: 0s                    Progress 2 / 10 	 Time remaining: 0s                    Progress 3 / 10 	 Time remaining: 0s                    Progress 4 / 10 	 Time remaining: 0s                    Progress 5 / 10 	 Time remaining: 0s                    Progress 6 / 10 	 Time remaining: 0s                    Progress 7 / 10 	 Time remaining: 0s                    Progress 8 / 10 	 Time remaining: 0s                    Progress 9 / 10 	 Time remaining: 0s                    Progress 10 / 10 	 Time remaining:                   [33m[ WARN] [1786978273.438830]: Removed 0 outlier corners.[0m
-
-
-..................................................................
-
-Calibration complete.
-
-
-Processed 10 images with 10 images used
-Calibration results 
-====================
-Camera-system parameters:
-cam0 (/camera_0/image_compressed):
-    type: <class 'libaslam_cv_python.OmniCameraGeometry'>
-    distortion: [] +- []
-    projection: [  1.73390482 729.69886597 730.4917494  640.27852721 353.80796564] +- [0.00435956 2.10037923 2.04142458 0.70886087 0.32842017]
-    reprojection error: [-0.000045, 0.000002] +- [1.128582, 1.119608]
-
-cam1 (/camera_1/image_compressed):
-    type: <class 'libaslam_cv_python.OmniCameraGeometry'>
-    distortion: [] +- []
-    projection: [  1.77043737 743.53153149 744.03197486 640.62388132 354.80204155] +- [0.00473554 2.18626321 2.18194937 0.59810532 0.34212453]
-    reprojection error: [0.000030, -0.000033] +- [0.431236, 0.683118]
-
-baseline T_1_0:
-    q: [-0.00202983  0.70786122 -0.00025778  0.70634858] +- [0.00121109 0.00212335 0.00112549]
-    t: [-0.01551015  0.00030072 -0.01587567] +- [0.00046122 0.00026592 0.0004958 ]
-
-
-
-Target configuration
-====================
-
-  Type: aprilgrid
-  Tags: 
-    Rows: 6
-    Cols: 6
-    Size: 0.055 [m]
-    Spacing 0.0165 [m]
-
-Results written to:
-  Saving camera chain calibration to file: /data/cjg/projects/SLAM/calibration/examples/test/stereo_10frames_ros1/kalibr/calibration-camchain.yaml
-  Detailed results written to file: /data/cjg/projects/SLAM/calibration/examples/test/stereo_10frames_ros1/kalibr/calibration-results-cam.txt
-
-Skipping result report generation (no-report enabled).
-
-{
-  "calibration_output": "/data/cjg/projects/SLAM/calibration/examples/test/stereo_10frames_ros1/kalibr",
-  "clean_ros1_bag": "/data/cjg/projects/SLAM/calibration/examples/test/stereo_10frames_ros1/datawash/calibration_clean.bag",
-  "detector": "NN-Detector",
-  "device": "gpu",
-  "input_type": "ros1_bag",
-  "output": "/data/cjg/projects/SLAM/calibration/examples/test/stereo_10frames_ros1",
-  "status": "completed"
-}

@@ -1,0 +1,55 @@
+{
+  "camera_ids": [
+    "cam0",
+    "cam1"
+  ],
+  "clean_ros1_bag": "/data/cjg/projects/SLAM/calibration/calibration_observation_selection/examples/stereo_10frames_calibration/datawash/calibration_clean.bag",
+  "detector": "nn",
+  "execution_providers": [
+    "CPUExecutionProvider"
+  ],
+  "input": "/data/cjg/projects/SLAM/calibration/calibration_observation_selection/examples/stereo_10frames/sequence",
+  "roles": "/data/cjg/projects/SLAM/calibration/calibration_observation_selection/examples/stereo_10frames_calibration/datawash/selected_roles.csv",
+  "selection": {
+    "anchor_counts": {
+      "cam0": 0,
+      "cam1": 0
+    },
+    "budgets": {
+      "anchor_per_camera": 0,
+      "covisible_per_edge": 100,
+      "mono_fill_per_camera": 0
+    },
+    "covisible_counts": {
+      "cam0-cam1": 10
+    },
+    "effective_thresholds": {
+      "anchor_iso": 0.5,
+      "anchor_radial_span": 0.25,
+      "covisible_iso": 0.3,
+      "covisible_radial_span": 0.0,
+      "mono_fill_iso": 0.3,
+      "mono_fill_radial_span": 0.2,
+      "sample_min_detection_points": 12
+    },
+    "mono_fill_counts": {
+      "cam0": 0,
+      "cam1": 0
+    },
+    "mono_grid_targets": {
+      "cam0": 8,
+      "cam1": 8
+    },
+    "per_camera_counts": {
+      "cam0": 10,
+      "cam1": 10
+    },
+    "per_camera_coverage_ratio": {
+      "cam0": 0.1718045112781955,
+      "cam1": 0.19421487603305784
+    },
+    "selected_groups": 10
+  },
+  "source_groups": 10,
+  "source_images": 20
+}

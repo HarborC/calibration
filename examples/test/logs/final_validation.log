@@ -1,8 +1,0 @@
-=== incremental native build ===
-ninja: Entering directory `kalibrlib/build'
-ninja: no work to do.
-=== Python compile check ===
-=== output assertions ===
-stereo_10frames_sequence PASS
-stereo_10frames_ros1 PASS
-stereo_10frames_ros2 PASS
